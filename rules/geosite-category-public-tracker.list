@@ -1,6 +1,6 @@
 # NAME: geosite-category-public-tracker
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-public-tracker
-# TOTAL: 437
+# TOTAL: 438
 host, 0123456789nonexistent.com, category-public-tracker
 host, 0d.kebhana.mx, category-public-tracker
 host, 10.rarbg.com, category-public-tracker
@@ -142,7 +142,6 @@ host, opentor.org, category-public-tracker
 host, opentracker.acgnx.com, category-public-tracker
 host, opentracker.acgnx.se, category-public-tracker
 host, opentracker.io, category-public-tracker
-host, opentrackr.org, category-public-tracker
 host, oscar.reyesleon.xyz, category-public-tracker
 host, p2p.0g.cx, category-public-tracker
 host, p2p.publictracker.xyz, category-public-tracker
@@ -315,7 +314,6 @@ host, tracker.netmap.top, category-public-tracker
 host, tracker.nighthawk.pw, category-public-tracker
 host, tracker.open-internet.nl, category-public-tracker
 host, tracker.openbittorrent.com, category-public-tracker
-host, tracker.opentrackr.org, category-public-tracker
 host, tracker.picotorrent.one, category-public-tracker
 host, tracker.pirateparty.gr, category-public-tracker
 host, tracker.plx.im, category-public-tracker
@@ -408,7 +406,7 @@ host, yolo.liberbear.com, category-public-tracker
 host, z.paranoid.agency, category-public-tracker
 host, zupix.online, category-public-tracker
 host-suffix, peckservers.com, category-public-tracker
-host-suffix, shnflac.net, category-public-tracker
+host-suffix, searchtor.to, category-public-tracker
 host-suffix, bitseduce.com, category-public-tracker
 host-suffix, biztorrents.com, category-public-tracker
 host-suffix, blackcats-games.net, category-public-tracker
@@ -417,15 +415,17 @@ host-suffix, freerainbowtables.com, category-public-tracker
 host-suffix, genesis-sp.org, category-public-tracker
 host-suffix, learnbits.me, category-public-tracker
 host-suffix, legittorrents.info, category-public-tracker
-host-suffix, megatorrents.kg, category-public-tracker
+host-suffix, shnflac.net, category-public-tracker
 host-suffix, mvgroup.org, category-public-tracker
 host-suffix, nnm-club.cc, category-public-tracker
 host-suffix, nnm-club.info, category-public-tracker
+host-suffix, opentracker.xyz, category-public-tracker
+host-suffix, opentrackr.org, category-public-tracker
 host-suffix, bit-hdtv.com, category-public-tracker
 host-suffix, all4nothin.net, category-public-tracker
-host-suffix, thegeeks.bz, category-public-tracker
+host-suffix, megatorrents.kg, category-public-tracker
 host-suffix, siambt.com, category-public-tracker
-host-suffix, searchtor.to, category-public-tracker
+host-suffix, thegeeks.bz, category-public-tracker
 host-suffix, theoccult.bz, category-public-tracker
 host-suffix, theplace.bz, category-public-tracker
 host-suffix, thetradersden.org, category-public-tracker
@@ -437,4 +437,5 @@ host-suffix, tvnihon.com, category-public-tracker
 host-suffix, worldboxingvideoarchive.com, category-public-tracker
 host-suffix, xwt-classics.net, category-public-tracker
 host-suffix, yuwabits.net, category-public-tracker
+host-suffix, zer0day.ch, category-public-tracker
 host-suffix, torrent.eu.org, category-public-tracker
