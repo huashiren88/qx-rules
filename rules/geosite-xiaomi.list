@@ -26,7 +26,7 @@ host-suffix, xiaomiinc.cn, xiaomi
 host-suffix, xiaomiinc.com, xiaomi
 host-suffix, xiaomiinc.net, xiaomi
 host-suffix, mi-dun.com, xiaomi
-host-suffix, miot-spec.org, xiaomi
+host-suffix, xiaomimimo.com, xiaomi
 host-suffix, xiaomimobile.com, xiaomi
 host-suffix, xiaomisa.cn, xiaomi
 host-suffix, xiaomisa.com, xiaomi
@@ -43,13 +43,13 @@ host-suffix, duokanbox.com, xiaomi
 host-suffix, xiaomiyoupin.com, xiaomi
 host-suffix, youpin.cn, xiaomi
 host-suffix, zmifi.com, xiaomi
-host-suffix, miaibox.com, xiaomi
+host-suffix, miot-spec.org, xiaomi
 host-suffix, xiaominr.com, xiaomi
 host-suffix, xiaoaiassist.com, xiaomi
-host-suffix, xiaomimimo.com, xiaomi
-host-suffix, xiaomidns.com.cn, xiaomi
-host-suffix, xiaomiinc.com.cn, xiaomi
+host-suffix, miaibox.com, xiaomi
 host-suffix, youpin.com.cn, xiaomi
+host-suffix, xiaomiinc.com.cn, xiaomi
+host-suffix, xiaomidns.com.cn, xiaomi
 host-suffix, c.mi.com, xiaomi
 host-suffix, global.market.xiaomi.com, xiaomi
 host-suffix, a.market.xiaomi.com, xiaomi
