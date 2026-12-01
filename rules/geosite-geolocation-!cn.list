@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 27249
+# TOTAL: 27250
 host, 1password.drift.click, geolocation-!cn
 host, 3dns-1.adobe.com, geolocation-!cn
 host, 3dns-2.adobe.com, geolocation-!cn
@@ -851,7 +851,7 @@ host-suffix, apple, geolocation-!cn
 host-suffix, android, geolocation-!cn
 host-suffix, amazon, geolocation-!cn
 host-suffix, jetbrains.ru, geolocation-!cn
-host-suffix, synaptic.net, geolocation-!cn
+host-suffix, tibetsupportgroup.org, geolocation-!cn
 host-suffix, 12joursdecadeauxdeitunes.com, geolocation-!cn
 host-suffix, 12vpn.com, geolocation-!cn
 host-suffix, 12vpn.net, geolocation-!cn
@@ -9867,7 +9867,7 @@ host-suffix, forza.net, geolocation-!cn
 host-suffix, forzamotorsport.net, geolocation-!cn
 host-suffix, forzaracingchampionship.com, geolocation-!cn
 host-suffix, forzarc.com, geolocation-!cn
-host-suffix, jitouch.com, geolocation-!cn
+host-suffix, fosebook.com, geolocation-!cn
 host-suffix, fotiolia.com, geolocation-!cn
 host-suffix, fotoiia.com, geolocation-!cn
 host-suffix, fotolia-noticias.com, geolocation-!cn
@@ -13121,7 +13121,7 @@ host-suffix, infinitetoons.com, geolocation-!cn
 host-suffix, infinitetube.com, geolocation-!cn
 host-suffix, infinityward.com, geolocation-!cn
 host-suffix, influencersgonewild.com, geolocation-!cn
-host-suffix, info-graf.fr, geolocation-!cn
+host-suffix, jitouch.com, geolocation-!cn
 host-suffix, infocert.digital, geolocation-!cn
 host-suffix, infocert.it, geolocation-!cn
 host-suffix, xiaomiflash.com, geolocation-!cn
@@ -14048,11 +14048,11 @@ host-suffix, jingpin.org, geolocation-!cn
 host-suffix, jinrizhiyi.news, geolocation-!cn
 host-suffix, jintian.net, geolocation-!cn
 host-suffix, jinx.com, geolocation-!cn
-host-suffix, newchen.com, geolocation-!cn
+host-suffix, jira-tcsbank.ru, geolocation-!cn
+host-suffix, jira.com, geolocation-!cn
+host-suffix, info-graf.fr, geolocation-!cn
 host-suffix, 12diasderegalosdeitunes.pe, geolocation-!cn
-host-suffix, fosebook.com, geolocation-!cn
-host-suffix, jitsi.org, geolocation-!cn
-host-suffix, jiuse.ai, geolocation-!cn
+host-suffix, visaeverywhereshop.com, geolocation-!cn
 host-suffix, xbox360.eu, geolocation-!cn
 host-suffix, jiuse.icu, geolocation-!cn
 host-suffix, jiuse.io, geolocation-!cn
@@ -17252,7 +17252,7 @@ host-suffix, newbienudes.com, geolocation-!cn
 host-suffix, newbrazz.com, geolocation-!cn
 host-suffix, willberiess.ru, geolocation-!cn
 host-suffix, newcenturymc.com, geolocation-!cn
-host-suffix, jira-tcsbank.ru, geolocation-!cn
+host-suffix, newchen.com, geolocation-!cn
 host-suffix, newdrediscount.com, geolocation-!cn
 host-suffix, neweconomyforum.com, geolocation-!cn
 host-suffix, newenergyfinance.com, geolocation-!cn
@@ -21718,6 +21718,7 @@ host-suffix, sngb.ru, geolocation-!cn
 host-suffix, snjulebu.com, geolocation-!cn
 host-suffix, watch-my-gf.com, geolocation-!cn
 host-suffix, snk-corp.info, geolocation-!cn
+host-suffix, snkesports.com, geolocation-!cn
 host-suffix, snkplaymore.info, geolocation-!cn
 host-suffix, snmc.io, geolocation-!cn
 host-suffix, snow.me, geolocation-!cn
@@ -22564,7 +22565,7 @@ host-suffix, symauth.com, geolocation-!cn
 host-suffix, symcb.com, geolocation-!cn
 host-suffix, symcd.com, geolocation-!cn
 host-suffix, synapse.org, geolocation-!cn
-host-suffix, jira.com, geolocation-!cn
+host-suffix, synaptic.net, geolocation-!cn
 host-suffix, syncback.com, geolocation-!cn
 host-suffix, synergyse.com, geolocation-!cn
 host-suffix, synology.com, geolocation-!cn
@@ -23171,7 +23172,7 @@ host-suffix, tibetpolicy.eu, geolocation-!cn
 host-suffix, vpnhub.com, geolocation-!cn
 host-suffix, tibetsociety.com, geolocation-!cn
 host-suffix, tibetsun.com, geolocation-!cn
-host-suffix, tibetsupportgroup.org, geolocation-!cn
+host-suffix, jitsi.org, geolocation-!cn
 host-suffix, tibetswiss.ch, geolocation-!cn
 host-suffix, tibettelegraph.com, geolocation-!cn
 host-suffix, tibettimes.net, geolocation-!cn
@@ -24625,7 +24626,7 @@ host-suffix, visaeurope.at, geolocation-!cn
 host-suffix, visaeurope.ch, geolocation-!cn
 host-suffix, visaeurope.lu, geolocation-!cn
 host-suffix, visaeurope.si, geolocation-!cn
-host-suffix, visaeverywhereshop.com, geolocation-!cn
+host-suffix, jiuse.ai, geolocation-!cn
 host-suffix, visafintechfasttrack.com, geolocation-!cn
 host-suffix, visafulfillment.com, geolocation-!cn
 host-suffix, visagiftcard.us, geolocation-!cn
