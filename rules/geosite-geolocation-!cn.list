@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 27250
+# TOTAL: 27251
 host, 1password.drift.click, geolocation-!cn
 host, 3dns-1.adobe.com, geolocation-!cn
 host, 3dns-2.adobe.com, geolocation-!cn
@@ -850,8 +850,8 @@ host-suffix, aws, geolocation-!cn
 host-suffix, apple, geolocation-!cn
 host-suffix, android, geolocation-!cn
 host-suffix, amazon, geolocation-!cn
-host-suffix, jetbrains.ru, geolocation-!cn
-host-suffix, tibetsupportgroup.org, geolocation-!cn
+host-suffix, jetbrains.org, geolocation-!cn
+host-suffix, okx.cab, geolocation-!cn
 host-suffix, 12joursdecadeauxdeitunes.com, geolocation-!cn
 host-suffix, 12vpn.com, geolocation-!cn
 host-suffix, 12vpn.net, geolocation-!cn
@@ -2121,6 +2121,7 @@ host-suffix, ziggo.nl, geolocation-!cn
 host-suffix, zibacity.com, geolocation-!cn
 host-suffix, zi.media, geolocation-!cn
 host-suffix, zhuzhushipin-app.com, geolocation-!cn
+host-suffix, alibabacloudsso.com, geolocation-!cn
 host-suffix, alicloud.com, geolocation-!cn
 host-suffix, alienware.ae, geolocation-!cn
 host-suffix, alienware.at, geolocation-!cn
@@ -4865,7 +4866,7 @@ host-suffix, bmw-motorrad.rs, geolocation-!cn
 host-suffix, bmw-motorrad.ru, geolocation-!cn
 host-suffix, bmw-motorrad.sa, geolocation-!cn
 host-suffix, bmw-motorrad.se, geolocation-!cn
-host-suffix, bmw-motorrad.si, geolocation-!cn
+host-suffix, jira.com, geolocation-!cn
 host-suffix, bmw-motorrad.sk, geolocation-!cn
 host-suffix, bmw-motorrad.sv, geolocation-!cn
 host-suffix, bmw-motorrad.tw, geolocation-!cn
@@ -5927,7 +5928,7 @@ host-suffix, cdn77.org, geolocation-!cn
 host-suffix, cdnblackmyth.club, geolocation-!cn
 host-suffix, cdninstagram.com, geolocation-!cn
 host-suffix, cdnjs.com, geolocation-!cn
-host-suffix, cdnlab.live, geolocation-!cn
+host-suffix, jitsi.org, geolocation-!cn
 host-suffix, cdnmail.ru, geolocation-!cn
 host-suffix, cdnmhws.cc, geolocation-!cn
 host-suffix, cdnmhwscc.vip, geolocation-!cn
@@ -13121,7 +13122,7 @@ host-suffix, infinitetoons.com, geolocation-!cn
 host-suffix, infinitetube.com, geolocation-!cn
 host-suffix, infinityward.com, geolocation-!cn
 host-suffix, influencersgonewild.com, geolocation-!cn
-host-suffix, jitouch.com, geolocation-!cn
+host-suffix, info-graf.fr, geolocation-!cn
 host-suffix, infocert.digital, geolocation-!cn
 host-suffix, infocert.it, geolocation-!cn
 host-suffix, xiaomiflash.com, geolocation-!cn
@@ -14012,8 +14013,8 @@ host-suffix, jetbrains.cloud, geolocation-!cn
 host-suffix, jetbrains.com, geolocation-!cn
 host-suffix, jetbrains.dev, geolocation-!cn
 host-suffix, jetbrains.net, geolocation-!cn
-host-suffix, jetbrains.org, geolocation-!cn
 host-suffix, 000webhost.com, geolocation-!cn
+host-suffix, jetbrains.ru, geolocation-!cn
 host-suffix, jetbrains.space, geolocation-!cn
 host-suffix, jetbrains.team, geolocation-!cn
 host-suffix, jetfuelapp.com, geolocation-!cn
@@ -14049,10 +14050,10 @@ host-suffix, jinrizhiyi.news, geolocation-!cn
 host-suffix, jintian.net, geolocation-!cn
 host-suffix, jinx.com, geolocation-!cn
 host-suffix, jira-tcsbank.ru, geolocation-!cn
-host-suffix, jira.com, geolocation-!cn
-host-suffix, info-graf.fr, geolocation-!cn
+host-suffix, bmw-motorrad.si, geolocation-!cn
 host-suffix, 12diasderegalosdeitunes.pe, geolocation-!cn
-host-suffix, visaeverywhereshop.com, geolocation-!cn
+host-suffix, cdnlab.live, geolocation-!cn
+host-suffix, jiuse.ai, geolocation-!cn
 host-suffix, xbox360.eu, geolocation-!cn
 host-suffix, jiuse.icu, geolocation-!cn
 host-suffix, jiuse.io, geolocation-!cn
@@ -18114,7 +18115,7 @@ host-suffix, okx-dns.com, geolocation-!cn
 host-suffix, okx-dns1.com, geolocation-!cn
 host-suffix, okx-dns2.com, geolocation-!cn
 host-suffix, okx.ac, geolocation-!cn
-host-suffix, okx.cab, geolocation-!cn
+host-suffix, jitouch.com, geolocation-!cn
 host-suffix, okx.com, geolocation-!cn
 host-suffix, whitesaas.com, geolocation-!cn
 host-suffix, older-women-movies.com, geolocation-!cn
@@ -23172,7 +23173,7 @@ host-suffix, tibetpolicy.eu, geolocation-!cn
 host-suffix, vpnhub.com, geolocation-!cn
 host-suffix, tibetsociety.com, geolocation-!cn
 host-suffix, tibetsun.com, geolocation-!cn
-host-suffix, jitsi.org, geolocation-!cn
+host-suffix, tibetsupportgroup.org, geolocation-!cn
 host-suffix, tibetswiss.ch, geolocation-!cn
 host-suffix, tibettelegraph.com, geolocation-!cn
 host-suffix, tibettimes.net, geolocation-!cn
@@ -24626,7 +24627,7 @@ host-suffix, visaeurope.at, geolocation-!cn
 host-suffix, visaeurope.ch, geolocation-!cn
 host-suffix, visaeurope.lu, geolocation-!cn
 host-suffix, visaeurope.si, geolocation-!cn
-host-suffix, jiuse.ai, geolocation-!cn
+host-suffix, visaeverywhereshop.com, geolocation-!cn
 host-suffix, visafintechfasttrack.com, geolocation-!cn
 host-suffix, visafulfillment.com, geolocation-!cn
 host-suffix, visagiftcard.us, geolocation-!cn
