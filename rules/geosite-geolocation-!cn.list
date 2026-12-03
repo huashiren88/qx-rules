@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 27251
+# TOTAL: 27247
 host, 1password.drift.click, geolocation-!cn
 host, 3dns-1.adobe.com, geolocation-!cn
 host, 3dns-2.adobe.com, geolocation-!cn
@@ -50,7 +50,6 @@ host, api.viu.now.com, geolocation-!cn
 host, apkmirror.disqus.com, geolocation-!cn
 host, apl-hamivideo.cdn.hinet.net, geolocation-!cn
 host, apple-tv-plus-press.apple.com, geolocation-!cn
-host, apple.com.akadns.net, geolocation-!cn
 host, appleworldwidedeveloper.hb-api.omtrdc.net, geolocation-!cn
 host, appleworldwidedeveloper.sc.omtrdc.net, geolocation-!cn
 host, appsgenaiserver-pa.clients.google.com, geolocation-!cn
@@ -102,7 +101,6 @@ host, clients1.google.com, geolocation-!cn
 host, cloudaicompanion.googleapis.com, geolocation-!cn
 host, cloudcode-pa.googleapis.com, geolocation-!cn
 host, cloudsync-prod.s3.amazonaws.com, geolocation-!cn
-host, configuration-lb.ls-apple.com.akadns.net, geolocation-!cn
 host, copilot-proxy.githubusercontent.com, geolocation-!cn
 host, copilot-telemetry-service.githubusercontent.com, geolocation-!cn
 host, copilot-telemetry.githubusercontent.com, geolocation-!cn
@@ -415,7 +413,6 @@ host, psg-int-eastus.cloudapp.net, geolocation-!cn
 host, pubg1.battleye.com, geolocation-!cn
 host, public-us-pingsx.api.clonoth.com, geolocation-!cn
 host, publicca.googleapis.com, geolocation-!cn
-host, push-apple.com.akadns.net, geolocation-!cn
 host, pvr-hamivideo.cdn.hinet.net, geolocation-!cn
 host, q676790b.pmhcjk.com, geolocation-!cn
 host, qualcomm.sc.omtrdc.net, geolocation-!cn
@@ -768,7 +765,6 @@ host, wwis-dubc1-vip96.adobe.com, geolocation-!cn
 host, wwis-dubc1-vip97.adobe.com, geolocation-!cn
 host, wwis-dubc1-vip98.adobe.com, geolocation-!cn
 host, wwis-dubc1-vip99.adobe.com, geolocation-!cn
-host, www-cdn.icloud.com.akadns.net, geolocation-!cn
 host, www.microsoft.com, geolocation-!cn
 host, www.quora.com.cdn.cloudflare.net, geolocation-!cn
 host, xtls.github.io, geolocation-!cn
