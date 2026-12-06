@@ -1,7 +1,8 @@
 # NAME: geosite-huawei@!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/huawei@!cn
-# TOTAL: 45
+# TOTAL: 46
 DOMAIN-SUFFIX,dbankcloud.ru
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,huaweicloud-dns.net
 DOMAIN-SUFFIX,huaweicloud-dns.org
 DOMAIN-SUFFIX,ae-ad-1.myhuaweicloud.com

@@ -1,6 +1,6 @@
 # NAME: geosite-bytedance@!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/bytedance@!cn
-# TOTAL: 54
+# TOTAL: 55
 DOMAIN-SUFFIX,byteglb.com
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,byteoversea.net
@@ -55,3 +55,4 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN-SUFFIX,analytics.tiktok.com
