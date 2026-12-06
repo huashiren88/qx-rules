@@ -1,7 +1,8 @@
 # NAME: geosite-huawei@!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/huawei@!cn
-# TOTAL: 45
+# TOTAL: 46
 host-suffix, dbankcloud.ru, huawei@!cn
+host-suffix, dt.dbankcloud.ru, huawei@!cn
 host-suffix, huaweicloud-dns.net, huawei@!cn
 host-suffix, huaweicloud-dns.org, huawei@!cn
 host-suffix, ae-ad-1.myhuaweicloud.com, huawei@!cn

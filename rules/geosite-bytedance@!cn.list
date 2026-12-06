@@ -1,6 +1,6 @@
 # NAME: geosite-bytedance@!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/bytedance@!cn
-# TOTAL: 54
+# TOTAL: 55
 host-suffix, byteglb.com, bytedance@!cn
 host-suffix, byteoversea.com, bytedance@!cn
 host-suffix, byteoversea.net, bytedance@!cn
@@ -55,3 +55,4 @@ host, roovza-launches.appsflyersdk.com, bytedance@!cn
 host, roovza.inapps.appsflyersdk.com, bytedance@!cn
 host, roovza.launches.appsflyersdk.com, bytedance@!cn
 host, roovza.skadsdk.appsflyersdk.com, bytedance@!cn
+host-suffix, analytics.tiktok.com, bytedance@!cn
