@@ -205,6 +205,13 @@ host, weatherkit.apple.com, apple@cn
 host, www.apple.com, apple@cn
 host, www.apple.com.edgekey.net.globalredir.akadns.net, apple@cn
 host, xp.apple.com, apple@cn
+host, amp-api-edge.music.apple.com, apple@cn
+host, amp-api.music.apple.com, apple@cn
+host, js-cdn.music.apple.com, apple@cn
+host, music.apple.com, apple@cn
+host, musicstatus.music.apple.com, apple@cn
+host, play.music.apple.com, apple@cn
+host, speedysub.music.apple.com, apple@cn
 host, certs-lb.apple.com.akadns.net, apple@cn
 host, certs.apple.com, apple@cn
 host, crl-lb.apple.com.akadns.net, apple@cn
@@ -294,12 +301,5 @@ host-suffix, researchkit.cn, apple@cn
 host-suffix, researchkit.com.cn, apple@cn
 host-suffix, swiftui.cn, apple@cn
 host-suffix, swiftui.com.cn, apple@cn
-host, amp-api-edge.music.apple.com, apple@cn
-host, amp-api.music.apple.com, apple@cn
-host, js-cdn.music.apple.com, apple@cn
-host, music.apple.com, apple@cn
-host, musicstatus.music.apple.com, apple@cn
-host, play.music.apple.com, apple@cn
-host, speedysub.music.apple.com, apple@cn
 host, amp-api.podcasts.apple.com, apple@cn
 host, podcasts.apple.com, apple@cn
