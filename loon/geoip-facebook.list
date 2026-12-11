@@ -1,6 +1,6 @@
 # NAME: geoip-facebook
 # SOURCE: MetaCubeX/meta-rules-dat geo/geoip/facebook
-# TOTAL: 124
+# TOTAL: 123
 IP-CIDR,31.13.24.0/21,no-resolve
 IP-CIDR,31.13.64.0/18,no-resolve
 IP-CIDR,45.64.40.0/22,no-resolve
@@ -96,7 +96,6 @@ IP-CIDR6,2a03:2887:ff22::/47,no-resolve
 IP-CIDR6,2a03:2887:ff27::/48,no-resolve
 IP-CIDR6,2a03:2887:ff28::/46,no-resolve
 IP-CIDR6,2a03:2887:ff2e::/47,no-resolve
-IP-CIDR6,2a03:2887:ff30::/48,no-resolve
 IP-CIDR6,2a03:2887:ff33::/48,no-resolve
 IP-CIDR6,2a03:2887:ff37::/48,no-resolve
 IP-CIDR6,2a03:2887:ff38::/46,no-resolve
