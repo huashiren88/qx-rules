@@ -1,9 +1,12 @@
 # NAME: geosite-google-gemini
 # SOURCE: MetaCubeX/meta-rules-dat geosite/google-gemini
-# TOTAL: 50
+# TOTAL: 57
 host, ai.google.dev, google-gemini
+host, alkalicore-pa.clients.google.com, google-gemini
 host, alkalicore-pa.clients6.google.com, google-gemini
+host, alkalimakersuite-pa.clients.google.com, google-gemini
 host, alkalimakersuite-pa.clients6.google.com, google-gemini
+host, webchannel-alkalimakersuite-pa.clients.google.com, google-gemini
 host, webchannel-alkalimakersuite-pa.clients6.google.com, google-gemini
 host, geminiweb-pa.clients.google.com, google-gemini
 host, geminiweb-pa.clients6.google.com, google-gemini
@@ -15,8 +18,11 @@ host, cloudcode-pa.googleapis.com, google-gemini
 host, daily-cloudcode-pa.googleapis.com, google-gemini
 host, notebooklm-pa.googleapis.com, google-gemini
 host, notebooklm.googleapis.com, google-gemini
+host, aicode.clients.google.com, google-gemini
+host, aicode.clients6.google.com, google-gemini
 host, antigravity-pa.googleapis.com, google-gemini
 host, antigravity.googleapis.com, google-gemini
+host, antigravity.static.usercontent.goog, google-gemini
 host-suffix, notebook.google, google-gemini
 host-suffix, deepmind.google, google-gemini
 host-suffix, gemma.ai, google-gemini
@@ -32,7 +38,7 @@ host-suffix, gemini.google, google-gemini
 host-suffix, notebooklm.google, google-gemini
 host-suffix, deepmind.com, google-gemini
 host-suffix, notebook.google.com, google-gemini
-host-suffix, makersuite.google.com, google-gemini
+host-suffix, aisandbox-pa.googleapis.com, google-gemini
 host-suffix, gemini.gstatic.com, google-gemini
 host-suffix, gemini.google.com, google-gemini
 host-suffix, notebooklm.google.com, google-gemini
@@ -40,14 +46,15 @@ host-suffix, bard.google.com, google-gemini
 host-suffix, jules.google.com, google-gemini
 host-suffix, aistudio.google.com, google-gemini
 host-suffix, labs.google.com, google-gemini
-host-suffix, geller-pa.googleapis.com, google-gemini
+host-suffix, makersuite.google.com, google-gemini
 host-suffix, flow.google.com, google-gemini
-host-suffix, aisandbox-pa.googleapis.com, google-gemini
+host-suffix, geller-pa.googleapis.com, google-gemini
 host-suffix, aicode.googleapis.com, google-gemini
 host-suffix, aida.googleapis.com, google-gemini
 host-suffix, robinfrontend-pa.googleapis.com, google-gemini
 host-suffix, opal.google.com, google-gemini
 host-suffix, proactivebackend-pa.googleapis.com, google-gemini
+host-suffix, antigravity.google.com, google-gemini
 host-suffix, generativelanguage.googleapis.com, google-gemini
 host-suffix, stitch.withgoogle.com, google-gemini
 host-suffix, labstailwind.pa.googleapis.com, google-gemini
