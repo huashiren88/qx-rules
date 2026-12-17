@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 27278
+# TOTAL: 27280
 host, 1password.drift.click, geolocation-!cn
 host, 3dns-1.adobe.com, geolocation-!cn
 host, 3dns-2.adobe.com, geolocation-!cn
@@ -852,7 +852,7 @@ host-suffix, apple, geolocation-!cn
 host-suffix, android, geolocation-!cn
 host-suffix, amazon, geolocation-!cn
 host-suffix, jfengtime.com, geolocation-!cn
-host-suffix, binancezh.kim, geolocation-!cn
+host-suffix, besterpornos.com, geolocation-!cn
 host-suffix, 12joursdecadeauxdeitunes.com, geolocation-!cn
 host-suffix, 12vpn.com, geolocation-!cn
 host-suffix, 12vpn.net, geolocation-!cn
@@ -3079,7 +3079,7 @@ host-suffix, artnudegalleries.com, geolocation-!cn
 host-suffix, artoferotica.info, geolocation-!cn
 host-suffix, artstation.com, geolocation-!cn
 host-suffix, artstationmedia.com, geolocation-!cn
-host-suffix, artstor.org, geolocation-!cn
+host-suffix, jiuse6666.com, geolocation-!cn
 host-suffix, artstorm.com, geolocation-!cn
 host-suffix, arvanstorage.ir, geolocation-!cn
 host-suffix, arweave.org, geolocation-!cn
@@ -3669,7 +3669,7 @@ host-suffix, bad.news, geolocation-!cn
 host-suffix, badaas.com, geolocation-!cn
 host-suffix, badasianpussy.com, geolocation-!cn
 host-suffix, badgen.net, geolocation-!cn
-host-suffix, jiuse6666.com, geolocation-!cn
+host-suffix, badiucao.com, geolocation-!cn
 host-suffix, badjojo.com, geolocation-!cn
 host-suffix, badoinkvr.com, geolocation-!cn
 host-suffix, badsexygirl.com, geolocation-!cn
@@ -4217,7 +4217,7 @@ host-suffix, bestchange.net, geolocation-!cn
 host-suffix, bestchange.ru, geolocation-!cn
 host-suffix, bestclouddrive.com, geolocation-!cn
 host-suffix, bestdori.com, geolocation-!cn
-host-suffix, besterpornos.com, geolocation-!cn
+host-suffix, jiuse821.com, geolocation-!cn
 host-suffix, bestescortgirls.nl, geolocation-!cn
 host-suffix, bestfreecams.club, geolocation-!cn
 host-suffix, bestfreesexgames.com, geolocation-!cn
@@ -4411,7 +4411,7 @@ host-suffix, binancezh.co, geolocation-!cn
 host-suffix, binancezh.com, geolocation-!cn
 host-suffix, binancezh.info, geolocation-!cn
 host-suffix, binancezh.ink, geolocation-!cn
-host-suffix, jiuse.io, geolocation-!cn
+host-suffix, binancezh.kim, geolocation-!cn
 host-suffix, binancezh.link, geolocation-!cn
 host-suffix, binancezh.live, geolocation-!cn
 host-suffix, binancezh.mobi, geolocation-!cn
@@ -14063,11 +14063,11 @@ host-suffix, jitouch.com, geolocation-!cn
 host-suffix, jitsi.org, geolocation-!cn
 host-suffix, jiuse.ai, geolocation-!cn
 host-suffix, xboxlive.com, geolocation-!cn
-host-suffix, postimages.org, geolocation-!cn
+host-suffix, jiuse.icu, geolocation-!cn
+host-suffix, jiuse.io, geolocation-!cn
+host-suffix, artstor.org, geolocation-!cn
 host-suffix, 12diasderegalosdeitunes.pe, geolocation-!cn
-host-suffix, badiucao.com, geolocation-!cn
-host-suffix, jiuse821.com, geolocation-!cn
-host-suffix, jiuse822.com, geolocation-!cn
+host-suffix, pshvpn.com, geolocation-!cn
 host-suffix, jiuse823.com, geolocation-!cn
 host-suffix, jivara.global, geolocation-!cn
 host-suffix, jiyou520.com, geolocation-!cn
@@ -18268,6 +18268,7 @@ host-suffix, opac-project.eu, geolocation-!cn
 host-suffix, whitexxxtube.com, geolocation-!cn
 host-suffix, openai.com, geolocation-!cn
 host-suffix, openai.org, geolocation-!cn
+host-suffix, openaifoundation.org, geolocation-!cn
 host-suffix, openaimerge.com, geolocation-!cn
 host-suffix, openamt.com, geolocation-!cn
 host-suffix, openapiplatform.com, geolocation-!cn
@@ -19593,7 +19594,7 @@ host-suffix, post852.com, geolocation-!cn
 host-suffix, postbank.ir, geolocation-!cn
 host-suffix, postegro.it, geolocation-!cn
 host-suffix, postgresql.org, geolocation-!cn
-host-suffix, jiuse.icu, geolocation-!cn
+host-suffix, postimages.org, geolocation-!cn
 host-suffix, postimg.cc, geolocation-!cn
 host-suffix, postini.com, geolocation-!cn
 host-suffix, postman.com, geolocation-!cn
@@ -19805,7 +19806,7 @@ host-suffix, psbank.ru, geolocation-!cn
 host-suffix, pscdn.co, geolocation-!cn
 host-suffix, pscp.tv, geolocation-!cn
 host-suffix, pse.is, geolocation-!cn
-host-suffix, pshvpn.com, geolocation-!cn
+host-suffix, jiuse822.com, geolocation-!cn
 host-suffix, psiphon.ca, geolocation-!cn
 host-suffix, psiphon3.com, geolocation-!cn
 host-suffix, pskb.com, geolocation-!cn
@@ -22629,6 +22630,7 @@ host-suffix, t2.ru, geolocation-!cn
 host-suffix, t66y.com, geolocation-!cn
 host-suffix, taa-usa.org, geolocation-!cn
 host-suffix, taaze.tw, geolocation-!cn
+host-suffix, tabbit.ai, geolocation-!cn
 host-suffix, taboola.com, geolocation-!cn
 host-suffix, tabooporn.tv, geolocation-!cn
 host-suffix, tabooporns.com, geolocation-!cn
