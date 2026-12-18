@@ -1,0 +1,5 @@
+# NAME: geosite-wise
+# SOURCE: MetaCubeX/meta-rules-dat geosite/wise
+# TOTAL: 2
+DOMAIN-SUFFIX,transferwise.com
+DOMAIN-SUFFIX,wise.com

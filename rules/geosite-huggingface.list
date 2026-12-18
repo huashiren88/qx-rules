@@ -1,0 +1,6 @@
+# NAME: geosite-huggingface
+# SOURCE: MetaCubeX/meta-rules-dat geosite/huggingface
+# TOTAL: 3
+host-suffix, hf.co, huggingface
+host-suffix, hf.space, huggingface
+host-suffix, huggingface.co, huggingface

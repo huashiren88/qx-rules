@@ -26,6 +26,7 @@ GEOSITE = [
     "jd@!cn", "xiaohongshu@!cn", "xiaomi@!cn", "netease@!cn", "taptap@!cn", "iqiyi@!cn",
     # Roblox 走 Steam 组（2026-11-03 加）
     "roblox",
+    "huggingface", "teamviewer", "wise", "futu", "itiger",
 ]
 # (输出名, 源路径)
 GEOIP = [

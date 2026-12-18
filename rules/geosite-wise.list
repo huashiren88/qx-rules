@@ -1,0 +1,5 @@
+# NAME: geosite-wise
+# SOURCE: MetaCubeX/meta-rules-dat geosite/wise
+# TOTAL: 2
+host-suffix, transferwise.com, wise
+host-suffix, wise.com, wise
