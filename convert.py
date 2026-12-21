@@ -31,6 +31,7 @@ GEOSITE = [
 # (输出名, 源路径)
 GEOIP = [
     ("private", "geo/geoip/private"), ("cn", "geo/geoip/cn"), ("telegram", "geo/geoip/telegram"),
+    ("cn-without-bgp", "geo/geoip/cn-without-bgp"),
     ("twitter", "geo/geoip/twitter"), ("facebook", "geo/geoip/facebook"),
     ("google", "geo/geoip/google"), ("netflix", "geo/geoip/netflix"),
     ("apple", "geo-lite/geoip/apple"),
