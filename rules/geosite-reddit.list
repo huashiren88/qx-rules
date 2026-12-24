@@ -2,7 +2,9 @@
 # SOURCE: MetaCubeX/meta-rules-dat geosite/reddit
 # TOTAL: 12
 host-suffix, redd.it, reddit
+host-suffix, reddit.app.link, reddit
 host-suffix, reddit.com, reddit
+host-suffix, reddit.map.fastly.net, reddit
 host-suffix, redditblog.com, reddit
 host-suffix, reddithelp.com, reddit
 host-suffix, redditinc.com, reddit
@@ -11,5 +13,3 @@ host-suffix, redditmedia.com, reddit
 host-suffix, redditspace.com, reddit
 host-suffix, redditstatic.com, reddit
 host-suffix, redditstatus.com, reddit
-host-suffix, reddit.app.link, reddit
-host-suffix, reddit.map.fastly.net, reddit

@@ -9,6 +9,8 @@ host-suffix, bookstagram.com, instagram
 host-suffix, carstagram.com, instagram
 host-suffix, cdninstagram.com, instagram
 host-suffix, chickstagram.com, instagram
+host-suffix, graph-fallback.instagram.com, instagram
+host-suffix, graph.instagram.com, instagram
 host-suffix, ig.me, instagram
 host-suffix, igcdn.com, instagram
 host-suffix, igsonar.com, instagram
@@ -67,11 +69,9 @@ host-suffix, intagrm.com, instagram
 host-suffix, intgram.com, instagram
 host-suffix, kingstagram.com, instagram
 host-suffix, lnstagram-help.com, instagram
-host-suffix, theinstagramhack.com, instagram
 host-suffix, oninstagram.com, instagram
 host-suffix, online-instagram.com, instagram
 host-suffix, onlineinstagram.com, instagram
+host-suffix, theinstagramhack.com, instagram
 host-suffix, web-instagram.net, instagram
 host-suffix, wwwinstagram.com, instagram
-host-suffix, graph.instagram.com, instagram
-host-suffix, graph-fallback.instagram.com, instagram

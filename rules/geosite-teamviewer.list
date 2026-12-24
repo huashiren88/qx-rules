@@ -1,8 +1,8 @@
 # NAME: geosite-teamviewer
 # SOURCE: MetaCubeX/meta-rules-dat geosite/teamviewer
 # TOTAL: 5
-host, client-teamviewer-com.trafficmanager.net, teamviewer
-host, teamviewer.com.cdn.cloudflare.net, teamviewer
+host-suffix, teamviewer.cn, teamviewer
 host-suffix, teamviewer.com, teamviewer
 host-suffix, teamviewer.us, teamviewer
-host-suffix, teamviewer.cn, teamviewer
+host, client-teamviewer-com.trafficmanager.net, teamviewer
+host, teamviewer.com.cdn.cloudflare.net, teamviewer

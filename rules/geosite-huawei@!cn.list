@@ -1,10 +1,6 @@
 # NAME: geosite-huawei@!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/huawei@!cn
 # TOTAL: 46
-host-suffix, dbankcloud.ru, huawei@!cn
-host-suffix, dt.dbankcloud.ru, huawei@!cn
-host-suffix, huaweicloud-dns.net, huawei@!cn
-host-suffix, huaweicloud-dns.org, huawei@!cn
 host-suffix, ae-ad-1.myhuaweicloud.com, huawei@!cn
 host-suffix, af-east-201.myhuaweicloud.com, huawei@!cn
 host-suffix, af-north-1.myhuaweicloud.com, huawei@!cn
@@ -24,6 +20,8 @@ host-suffix, as-south-201.myhuaweicloud.com, huawei@!cn
 host-suffix, as-south-205.myhuaweicloud.com, huawei@!cn
 host-suffix, as-south-207.myhuaweicloud.com, huawei@!cn
 host-suffix, ca-east-201.myhuaweicloud.com, huawei@!cn
+host-suffix, dbankcloud.ru, huawei@!cn
+host-suffix, dt.dbankcloud.ru, huawei@!cn
 host-suffix, eu-central-201.myhuaweicloud.com, huawei@!cn
 host-suffix, eu-central-202.myhuaweicloud.com, huawei@!cn
 host-suffix, eu-north-201.myhuaweicloud.com, huawei@!cn
@@ -31,6 +29,8 @@ host-suffix, eu-west-0.myhuaweicloud.com, huawei@!cn
 host-suffix, eu-west-1.myhuaweicloud.com, huawei@!cn
 host-suffix, eu-west-101.myhuaweicloud.com, huawei@!cn
 host-suffix, eu-west-201.myhuaweicloud.com, huawei@!cn
+host-suffix, huaweicloud-dns.net, huawei@!cn
+host-suffix, huaweicloud-dns.org, huawei@!cn
 host-suffix, la-north-2.myhuaweicloud.com, huawei@!cn
 host-suffix, la-north-205.myhuaweicloud.com, huawei@!cn
 host-suffix, la-south-2.myhuaweicloud.com, huawei@!cn

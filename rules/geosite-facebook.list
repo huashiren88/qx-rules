@@ -1,12 +1,12 @@
 # NAME: geosite-facebook
 # SOURCE: MetaCubeX/meta-rules-dat geosite/facebook
 # TOTAL: 397
-host, fbcdn-a.akamaihd.net, facebook
 host-suffix, aboutfacebook.com, facebook
 host-suffix, accessfacebookfromschool.com, facebook
 host-suffix, acebooik.com, facebook
 host-suffix, acebook.com, facebook
 host-suffix, advancediddetection.com, facebook
+host-suffix, analytics.facebook.com, facebook
 host-suffix, askfacebook.net, facebook
 host-suffix, askfacebook.org, facebook
 host-suffix, atdmt2.com, facebook
@@ -113,6 +113,7 @@ host-suffix, facebook30.com, facebook
 host-suffix, facebook30.net, facebook
 host-suffix, facebook30.org, facebook
 host-suffix, facebook4business.com, facebook
+host-suffix, facebookads.com, facebook
 host-suffix, facebookadvertisingsecrets.com, facebook
 host-suffix, facebookatschool.com, facebook
 host-suffix, facebookawards.com, facebook
@@ -202,6 +203,7 @@ host-suffix, facebooktv.net, facebook
 host-suffix, facebooktv.org, facebook
 host-suffix, facebookvacation.com, facebook
 host-suffix, facebookw.com, facebook
+host-suffix, facebookwork.com, facebook
 host-suffix, facebookworld.com, facebook
 host-suffix, facebool.com, facebook
 host-suffix, facebool.info, facebook
@@ -371,7 +373,9 @@ host-suffix, newsfeed.com, facebook
 host-suffix, nextstop.com, facebook
 host-suffix, online-deals.net, facebook
 host-suffix, opencreate.org, facebook
+host-suffix, pixel.facebook.com, facebook
 host-suffix, reachtheworldonfacebook.com, facebook
+host-suffix, redkix.com, facebook
 host-suffix, shopfacebook.com, facebook
 host-suffix, sportsfacebook.com, facebook
 host-suffix, sportstream.com, facebook
@@ -384,6 +388,8 @@ host-suffix, thefind.com, facebook
 host-suffix, toplayerserver.com, facebook
 host-suffix, viewpointsfromfacebook.com, facebook
 host-suffix, whyfacebook.com, facebook
+host-suffix, workplace.com, facebook
+host-suffix, workplaceusecases.com, facebook
 host-suffix, worldhack.com, facebook
 host-suffix, www-facebook.com, facebook
 host-suffix, wwwfacebok.com, facebook
@@ -391,10 +397,4 @@ host-suffix, wwwfacebook.com, facebook
 host-suffix, wwwmfacebook.com, facebook
 host-suffix, zuckerberg.com, facebook
 host-suffix, zuckerberg.net, facebook
-host-suffix, facebookwork.com, facebook
-host-suffix, redkix.com, facebook
-host-suffix, workplace.com, facebook
-host-suffix, workplaceusecases.com, facebook
-host-suffix, analytics.facebook.com, facebook
-host-suffix, facebookads.com, facebook
-host-suffix, pixel.facebook.com, facebook
+host, fbcdn-a.akamaihd.net, facebook
