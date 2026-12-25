@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 26942
+# TOTAL: 26947
 host-suffix, 000webhost.com, geolocation-!cn
 host-suffix, 01.org, geolocation-!cn
 host-suffix, 02weqj32.com, geolocation-!cn
@@ -3681,6 +3681,7 @@ host-suffix, binance.us, geolocation-!cn
 host-suffix, binance.vision, geolocation-!cn
 host-suffix, binanceapi.com, geolocation-!cn
 host-suffix, binancecnt.com, geolocation-!cn
+host-suffix, binancefuture.com, geolocation-!cn
 host-suffix, binanceru.net, geolocation-!cn
 host-suffix, binancezh.be, geolocation-!cn
 host-suffix, binancezh.biz, geolocation-!cn
@@ -6651,6 +6652,7 @@ host-suffix, delltechcenter.com, geolocation-!cn
 host-suffix, delltechnologies.com, geolocation-!cn
 host-suffix, delltechnologiescapital.com, geolocation-!cn
 host-suffix, delltechnologiesworld.com, geolocation-!cn
+host-suffix, delta-dubbing.online, geolocation-!cn
 host-suffix, deltacredit.ru, geolocation-!cn
 host-suffix, deluxe.com.hk, geolocation-!cn
 host-suffix, delvenetworks.com, geolocation-!cn
@@ -19657,6 +19659,7 @@ host-suffix, redditmedia.com, geolocation-!cn
 host-suffix, redditspace.com, geolocation-!cn
 host-suffix, redditstatic.com, geolocation-!cn
 host-suffix, redditstatus.com, geolocation-!cn
+host-suffix, reddituploads.com, geolocation-!cn
 host-suffix, redfaptube.com, geolocation-!cn
 host-suffix, redgifs.com, geolocation-!cn
 host-suffix, redhat.com, geolocation-!cn
@@ -23712,6 +23715,7 @@ host-suffix, ventureswell.com, geolocation-!cn
 host-suffix, veporn.com, geolocation-!cn
 host-suffix, vepornhd.club, geolocation-!cn
 host-suffix, veporno.net, geolocation-!cn
+host-suffix, vercel-analytics.com, geolocation-!cn
 host-suffix, vercel-dns.com, geolocation-!cn
 host-suffix, vercel-insights.com, geolocation-!cn
 host-suffix, vercel-status.com, geolocation-!cn
@@ -23721,6 +23725,7 @@ host-suffix, vercel.blog, geolocation-!cn
 host-suffix, vercel.com, geolocation-!cn
 host-suffix, vercel.dev, geolocation-!cn
 host-suffix, vercel.events, geolocation-!cn
+host-suffix, vercel.link, geolocation-!cn
 host-suffix, vercel.live, geolocation-!cn
 host-suffix, vercel.pub, geolocation-!cn
 host-suffix, vercel.sh, geolocation-!cn

@@ -1,6 +1,6 @@
 # NAME: geosite-category-entertainment
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-entertainment
-# TOTAL: 2182
+# TOTAL: 2183
 host-suffix, 100classicbooks.com, category-entertainment
 host-suffix, 112263.com, category-entertainment
 host-suffix, 12diasdepresentesdeitunes.com, category-entertainment
@@ -285,6 +285,7 @@ host-suffix, daznplayer.com, category-entertainment
 host-suffix, daznservices.com, category-entertainment
 host-suffix, deadspacegame.com, category-entertainment
 host-suffix, deezer.com, category-entertainment
+host-suffix, delta-dubbing.online, category-entertainment
 host-suffix, demonware.net, category-entertainment
 host-suffix, denfaminicogamer.jp, category-entertainment
 host-suffix, dengekionline.com, category-entertainment

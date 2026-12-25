@@ -1,6 +1,6 @@
 # NAME: geosite-category-dev
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-dev
-# TOTAL: 733
+# TOTAL: 735
 host-suffix, 01.org, category-dev
 host-suffix, accountkit.com, category-dev
 host-suffix, acpica.com, category-dev
@@ -564,6 +564,7 @@ host-suffix, v8project.org, category-dev
 host-suffix, vagrantcloud.com, category-dev
 host-suffix, vagrantup.com, category-dev
 host-suffix, vaultproject.io, category-dev
+host-suffix, vercel-analytics.com, category-dev
 host-suffix, vercel-dns.com, category-dev
 host-suffix, vercel-insights.com, category-dev
 host-suffix, vercel-status.com, category-dev
@@ -573,6 +574,7 @@ host-suffix, vercel.blog, category-dev
 host-suffix, vercel.com, category-dev
 host-suffix, vercel.dev, category-dev
 host-suffix, vercel.events, category-dev
+host-suffix, vercel.link, category-dev
 host-suffix, vercel.live, category-dev
 host-suffix, vercel.pub, category-dev
 host-suffix, vercel.sh, category-dev
