@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 26947
+# TOTAL: 26948
 host-suffix, 000webhost.com, geolocation-!cn
 host-suffix, 01.org, geolocation-!cn
 host-suffix, 02weqj32.com, geolocation-!cn
@@ -24762,6 +24762,7 @@ host-suffix, welcomix.com, geolocation-!cn
 host-suffix, weldberies.ru, geolocation-!cn
 host-suffix, weldberres.ru, geolocation-!cn
 host-suffix, weldberric.ru, geolocation-!cn
+host-suffix, welib.gl, geolocation-!cn
 host-suffix, wellberes.ru, geolocation-!cn
 host-suffix, wellberies.ru, geolocation-!cn
 host-suffix, wellfuckedwife.com, geolocation-!cn
