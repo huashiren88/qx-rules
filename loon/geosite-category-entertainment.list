@@ -1,6 +1,6 @@
 # NAME: geosite-category-entertainment
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-entertainment
-# TOTAL: 2182
+# TOTAL: 2183
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
@@ -285,6 +285,7 @@ DOMAIN-SUFFIX,daznplayer.com
 DOMAIN-SUFFIX,daznservices.com
 DOMAIN-SUFFIX,deadspacegame.com
 DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,demonware.net
 DOMAIN-SUFFIX,denfaminicogamer.jp
 DOMAIN-SUFFIX,dengekionline.com
