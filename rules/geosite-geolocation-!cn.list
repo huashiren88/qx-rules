@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 26948
+# TOTAL: 26984
 host-suffix, 000webhost.com, geolocation-!cn
 host-suffix, 01.org, geolocation-!cn
 host-suffix, 02weqj32.com, geolocation-!cn
@@ -1812,6 +1812,7 @@ host-suffix, annamilk.com, geolocation-!cn
 host-suffix, annas-archive.gd, geolocation-!cn
 host-suffix, annas-archive.gl, geolocation-!cn
 host-suffix, annas-archive.pk, geolocation-!cn
+host-suffix, anntw.com, geolocation-!cn
 host-suffix, annualpelvicexam.com, geolocation-!cn
 host-suffix, annualreviews.org, geolocation-!cn
 host-suffix, anobii.com, geolocation-!cn
@@ -2411,6 +2412,7 @@ host-suffix, asianwifeporn.com, geolocation-!cn
 host-suffix, asianxxxvideos.cc, geolocation-!cn
 host-suffix, asiaone.com, geolocation-!cn
 host-suffix, asiasociety.org, geolocation-!cn
+host-suffix, asiatimes.com, geolocation-!cn
 host-suffix, asjmapihost.cc, geolocation-!cn
 host-suffix, ask.com, geolocation-!cn
 host-suffix, askfacebook.net, geolocation-!cn
@@ -4727,6 +4729,7 @@ host-suffix, bunka.go.jp, geolocation-!cn
 host-suffix, bunny.net, geolocation-!cn
 host-suffix, bunnycdn.com, geolocation-!cn
 host-suffix, bunnylust.com, geolocation-!cn
+host-suffix, bunshun.jp, geolocation-!cn
 host-suffix, burningcamel.com, geolocation-!cn
 host-suffix, burstly.net, geolocation-!cn
 host-suffix, burstlyrewards.com, geolocation-!cn
@@ -5225,6 +5228,7 @@ host-suffix, cdnmail.ru, geolocation-!cn
 host-suffix, cdnmhws.cc, geolocation-!cn
 host-suffix, cdnmhwscc.vip, geolocation-!cn
 host-suffix, cdnpure.com, geolocation-!cn
+host-suffix, cdns.com.tw, geolocation-!cn
 host-suffix, cdnuc.vip, geolocation-!cn
 host-suffix, cdnvideo.ru, geolocation-!cn
 host-suffix, cdnvideohub.com, geolocation-!cn
@@ -5422,9 +5426,11 @@ host-suffix, cherrysave.com, geolocation-!cn
 host-suffix, chess.com, geolocation-!cn
 host-suffix, chesscomfiles.com, geolocation-!cn
 host-suffix, chhongbi.org, geolocation-!cn
+host-suffix, chiangraitimes.com, geolocation-!cn
 host-suffix, chianxv.buzz, geolocation-!cn
 host-suffix, chibabank.co.jp, geolocation-!cn
 host-suffix, chibakogyo-bank.co.jp, geolocation-!cn
+host-suffix, chibanippo.co.jp, geolocation-!cn
 host-suffix, chicagolandbmw.com, geolocation-!cn
 host-suffix, chicksonblackdicks.com, geolocation-!cn
 host-suffix, chickstagram.com, geolocation-!cn
@@ -5522,6 +5528,7 @@ host-suffix, cht.com.tw, geolocation-!cn
 host-suffix, chtf.org.tw, geolocation-!cn
 host-suffix, chuangb15.xyz, geolocation-!cn
 host-suffix, chubbypornonly.com, geolocation-!cn
+host-suffix, chugoku-np.co.jp, geolocation-!cn
 host-suffix, chugokubank.co.jp, geolocation-!cn
 host-suffix, chuneo.xyz, geolocation-!cn
 host-suffix, chunja19.net, geolocation-!cn
@@ -5796,6 +5803,7 @@ host-suffix, cnet.co.kr, geolocation-!cn
 host-suffix, cnet.com, geolocation-!cn
 host-suffix, cnet.de, geolocation-!cn
 host-suffix, cnetfrance.fr, geolocation-!cn
+host-suffix, cnews.com.tw, geolocation-!cn
 host-suffix, cnivogue.com.au, geolocation-!cn
 host-suffix, cnix-gov-cn.com, geolocation-!cn
 host-suffix, cnn.com, geolocation-!cn
@@ -6792,6 +6800,7 @@ host-suffix, diabrowser.engineering, geolocation-!cn
 host-suffix, dialga.com, geolocation-!cn
 host-suffix, dialogflow.com, geolocation-!cn
 host-suffix, diamantewebcam.com, geolocation-!cn
+host-suffix, diamond.jp, geolocation-!cn
 host-suffix, diamondgirls.co.uk, geolocation-!cn
 host-suffix, diamondgirlstudio.com, geolocation-!cn
 host-suffix, dianapost.com, geolocation-!cn
@@ -10158,6 +10167,7 @@ host-suffix, glitchwave.com, geolocation-!cn
 host-suffix, global-sci.org, geolocation-!cn
 host-suffix, globaledu.org, geolocation-!cn
 host-suffix, globaljihad.net, geolocation-!cn
+host-suffix, globalnewstv.com.tw, geolocation-!cn
 host-suffix, globalrescue.net, geolocation-!cn
 host-suffix, globalriskregulator.com, geolocation-!cn
 host-suffix, globalsecurity.org, geolocation-!cn
@@ -10779,6 +10789,7 @@ host-suffix, guishan.org, geolocation-!cn
 host-suffix, gumroad.com, geolocation-!cn
 host-suffix, gumtree.sg, geolocation-!cn
 host-suffix, gunmabank.co.jp, geolocation-!cn
+host-suffix, gunosy.com, geolocation-!cn
 host-suffix, gunsamerica.com, geolocation-!cn
 host-suffix, guo.media, geolocation-!cn
 host-suffix, guochantube.com, geolocation-!cn
@@ -11401,6 +11412,7 @@ host-suffix, hochu.tv, geolocation-!cn
 host-suffix, hoes.com, geolocation-!cn
 host-suffix, hoge.7jp.info, geolocation-!cn
 host-suffix, hojemacau.com.mo, geolocation-!cn
+host-suffix, hokkaido-np.co.jp, geolocation-!cn
 host-suffix, hokkoku.co.jp, geolocation-!cn
 host-suffix, hokuetsubank.co.jp, geolocation-!cn
 host-suffix, hokutobank.co.jp, geolocation-!cn
@@ -11928,6 +11940,7 @@ host-suffix, i-book.com, geolocation-!cn
 host-suffix, i-book.net, geolocation-!cn
 host-suffix, i-cable.com, geolocation-!cn
 host-suffix, i-cablecomm.com, geolocation-!cn
+host-suffix, i-meihua.com, geolocation-!cn
 host-suffix, i-mobile.co.jp, geolocation-!cn
 host-suffix, i-o-u.info, geolocation-!cn
 host-suffix, i-scmp.com, geolocation-!cn
@@ -13110,6 +13123,7 @@ host-suffix, iyouport.org, geolocation-!cn
 host-suffix, iza.ne.jp, geolocation-!cn
 host-suffix, izbank.ir, geolocation-!cn
 host-suffix, izmirautodeskegitimleri.com, geolocation-!cn
+host-suffix, j-cast.com, geolocation-!cn
 host-suffix, j.mp, geolocation-!cn
 host-suffix, j2objc.org, geolocation-!cn
 host-suffix, jabcomix.com, geolocation-!cn
@@ -13310,6 +13324,7 @@ host-suffix, jayspov.net, geolocation-!cn
 host-suffix, jb.gg, geolocation-!cn
 host-suffix, jb22.lol, geolocation-!cn
 host-suffix, jbe-platform.com, geolocation-!cn
+host-suffix, jbpress.ismedia.jp, geolocation-!cn
 host-suffix, jburl.top, geolocation-!cn
 host-suffix, jc11.tw, geolocation-!cn
 host-suffix, jcpenney.com, geolocation-!cn
@@ -13617,6 +13632,7 @@ host-suffix, kamisama-maeda-lab.com, geolocation-!cn
 host-suffix, kamkombank.ru, geolocation-!cn
 host-suffix, kampalaexclusiveescorts.com, geolocation-!cn
 host-suffix, kanald.com.tr, geolocation-!cn
+host-suffix, kanaloco.jp, geolocation-!cn
 host-suffix, kanav.info, geolocation-!cn
 host-suffix, kannewyork.com, geolocation-!cn
 host-suffix, kanporno.com, geolocation-!cn
@@ -13856,6 +13872,7 @@ host-suffix, knowyourmeme.com, geolocation-!cn
 host-suffix, knoxemm.com, geolocation-!cn
 host-suffix, koalaporn.com, geolocation-!cn
 host-suffix, kobbeatssbydredk.com, geolocation-!cn
+host-suffix, kobe-np.co.jp, geolocation-!cn
 host-suffix, kobe-pastel.com, geolocation-!cn
 host-suffix, kobo.com, geolocation-!cn
 host-suffix, kobobooks.com, geolocation-!cn
@@ -13957,6 +13974,7 @@ host-suffix, kyodo-d.jp, geolocation-!cn
 host-suffix, kyodoimages.jp, geolocation-!cn
 host-suffix, kyodonews.jp, geolocation-!cn
 host-suffix, kyodonews.net, geolocation-!cn
+host-suffix, kyoto-np.co.jp, geolocation-!cn
 host-suffix, kyotobank.co.jp, geolocation-!cn
 host-suffix, kyurem.com, geolocation-!cn
 host-suffix, kzaobao.com, geolocation-!cn
@@ -16631,8 +16649,10 @@ host-suffix, newpipe.net, geolocation-!cn
 host-suffix, newpppp.com, geolocation-!cn
 host-suffix, news.co.uk, geolocation-!cn
 host-suffix, news.com.au, geolocation-!cn
+host-suffix, news.livedoor.com, geolocation-!cn
 host-suffix, news.mt.co.kr, geolocation-!cn
 host-suffix, news.net.au, geolocation-!cn
+host-suffix, news.ntv.co.jp, geolocation-!cn
 host-suffix, news.seehua.com, geolocation-!cn
 host-suffix, news1.kr, geolocation-!cn
 host-suffix, news18.com, geolocation-!cn
@@ -16647,6 +16667,7 @@ host-suffix, newscommercial.co.uk, geolocation-!cn
 host-suffix, newsconcierge.com.au, geolocation-!cn
 host-suffix, newscorp.com, geolocation-!cn
 host-suffix, newscorpaustralia.com, geolocation-!cn
+host-suffix, newsdig.tbs.co.jp, geolocation-!cn
 host-suffix, newsensations.com, geolocation-!cn
 host-suffix, newsextv.com, geolocation-!cn
 host-suffix, newsexwap.com, geolocation-!cn
@@ -16660,6 +16681,7 @@ host-suffix, newsmax.com, geolocation-!cn
 host-suffix, newsmax.in, geolocation-!cn
 host-suffix, newsmaxtv.com, geolocation-!cn
 host-suffix, newsnowfox.com, geolocation-!cn
+host-suffix, newspicks.com, geolocation-!cn
 host-suffix, newsprestigenetwork.com.au, geolocation-!cn
 host-suffix, newsprinters.co.uk, geolocation-!cn
 host-suffix, newssyndication.com, geolocation-!cn
@@ -16783,6 +16805,7 @@ host-suffix, nicomanga.jp, geolocation-!cn
 host-suffix, niconico.com, geolocation-!cn
 host-suffix, nicoseiga.jp, geolocation-!cn
 host-suffix, nicovideo.jp, geolocation-!cn
+host-suffix, nifty.com, geolocation-!cn
 host-suffix, night.livedoor.biz, geolocation-!cn
 host-suffix, nightclub.eu, geolocation-!cn
 host-suffix, nights.fun, geolocation-!cn
@@ -16999,6 +17022,7 @@ host-suffix, niosii.com, geolocation-!cn
 host-suffix, niosii.net, geolocation-!cn
 host-suffix, nipbank.ru, geolocation-!cn
 host-suffix, nirsoft.net, geolocation-!cn
+host-suffix, nishinippon.co.jp, geolocation-!cn
 host-suffix, nishinipponbank.co.jp, geolocation-!cn
 host-suffix, nist.gov, geolocation-!cn
 host-suffix, nitter.cc, geolocation-!cn
@@ -17458,6 +17482,7 @@ host-suffix, okcdn.ru, geolocation-!cn
 host-suffix, okcoin.com, geolocation-!cn
 host-suffix, okex.com, geolocation-!cn
 host-suffix, okinawabank.co.jp, geolocation-!cn
+host-suffix, okinawatimes.co.jp, geolocation-!cn
 host-suffix, okiwine.jp, geolocation-!cn
 host-suffix, okk.tw, geolocation-!cn
 host-suffix, okkisokuho.com, geolocation-!cn
@@ -18394,6 +18419,7 @@ host-suffix, pinterest.uk, geolocation-!cn
 host-suffix, pinterest.vn, geolocation-!cn
 host-suffix, pinterestmail.com, geolocation-!cn
 host-suffix, pintool.com, geolocation-!cn
+host-suffix, pinview.com.tw, geolocation-!cn
 host-suffix, piratecams.com, geolocation-!cn
 host-suffix, pirates-forum.org, geolocation-!cn
 host-suffix, pirouvr.com, geolocation-!cn
@@ -19025,6 +19051,7 @@ host-suffix, prepsure.com, geolocation-!cn
 host-suffix, presentation.new, geolocation-!cn
 host-suffix, presentationzen.com, geolocation-!cn
 host-suffix, president.ir, geolocation-!cn
+host-suffix, president.jp, geolocation-!cn
 host-suffix, presidentlee.tw, geolocation-!cn
 host-suffix, press.vin, geolocation-!cn
 host-suffix, pressria.ru, geolocation-!cn
@@ -21038,6 +21065,7 @@ host-suffix, sling.com, geolocation-!cn
 host-suffix, slinginternational.com, geolocation-!cn
 host-suffix, slobodnaevropa.mk, geolocation-!cn
 host-suffix, slotbitches.com, geolocation-!cn
+host-suffix, slownews.com, geolocation-!cn
 host-suffix, slutload.com, geolocation-!cn
 host-suffix, slutmoonbeam.com, geolocation-!cn
 host-suffix, sluts.xyz, geolocation-!cn
@@ -21061,6 +21089,7 @@ host-suffix, smartexpos.com, geolocation-!cn
 host-suffix, smartfea.com, geolocation-!cn
 host-suffix, smartline.com.au, geolocation-!cn
 host-suffix, smartnastran.com, geolocation-!cn
+host-suffix, smartnews.com, geolocation-!cn
 host-suffix, smartone.com, geolocation-!cn
 host-suffix, smartoneholdings.com, geolocation-!cn
 host-suffix, smartonerobotics.com, geolocation-!cn
@@ -22036,6 +22065,7 @@ host-suffix, taiwanjustice.net, geolocation-!cn
 host-suffix, taiwanncf.org.tw, geolocation-!cn
 host-suffix, taiwannews.com.tw, geolocation-!cn
 host-suffix, taiwansex.tw, geolocation-!cn
+host-suffix, taiwantimes.com.tw, geolocation-!cn
 host-suffix, taiwantoday.tw, geolocation-!cn
 host-suffix, taiwantt.org.tw, geolocation-!cn
 host-suffix, tajimabank.co.jp, geolocation-!cn
@@ -22084,6 +22114,7 @@ host-suffix, target.my.com, geolocation-!cn
 host-suffix, target.vk.ru, geolocation-!cn
 host-suffix, targetimg1.com, geolocation-!cn
 host-suffix, tarkov.com, geolocation-!cn
+host-suffix, taronews.tw, geolocation-!cn
 host-suffix, tarr.uspto.gov, geolocation-!cn
 host-suffix, tasexy.com, geolocation-!cn
 host-suffix, tasexy.top, geolocation-!cn
@@ -22282,8 +22313,11 @@ host-suffix, thai-xxx.com, geolocation-!cn
 host-suffix, thai69.com, geolocation-!cn
 host-suffix, thaichix.com, geolocation-!cn
 host-suffix, thaicuties.com, geolocation-!cn
+host-suffix, thaiexaminer.com, geolocation-!cn
 host-suffix, thaigirls.net, geolocation-!cn
 host-suffix, thaigirls100.net, geolocation-!cn
+host-suffix, thaipbsworld.com, geolocation-!cn
+host-suffix, thaipublica.org, geolocation-!cn
 host-suffix, thanksloyalty.com, geolocation-!cn
 host-suffix, thawte.com, geolocation-!cn
 host-suffix, thawte.de, geolocation-!cn
@@ -22722,6 +22756,7 @@ host-suffix, token.im, geolocation-!cn
 host-suffix, tokenlon.im, geolocation-!cn
 host-suffix, tokenplus.app, geolocation-!cn
 host-suffix, tokyo-hot.com, geolocation-!cn
+host-suffix, tokyo-np.co.jp, geolocation-!cn
 host-suffix, tokyo-porn-tube.com, geolocation-!cn
 host-suffix, tokyo-sports.co.jp, geolocation-!cn
 host-suffix, tokyo-tosho.net, geolocation-!cn
@@ -23220,6 +23255,7 @@ host-suffix, twttr.net, geolocation-!cn
 host-suffix, twvid.com, geolocation-!cn
 host-suffix, tx.me, geolocation-!cn
 host-suffix, tx5254.com, geolocation-!cn
+host-suffix, txbiz.tv-tokyo.co.jp, geolocation-!cn
 host-suffix, txcloud.net, geolocation-!cn
 host-suffix, txdirectv.com, geolocation-!cn
 host-suffix, txqzz34r.com, geolocation-!cn
