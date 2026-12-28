@@ -1,0 +1,6 @@
+# NAME: geosite-hcaptcha
+# SOURCE: MetaCubeX/meta-rules-dat geosite/hcaptcha
+# TOTAL: 3
+DOMAIN-SUFFIX,botstop.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,hcaptchastatus.com
