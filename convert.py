@@ -35,6 +35,7 @@ GEOIP = [
     ("twitter", "geo/geoip/twitter"), ("facebook", "geo/geoip/facebook"),
     ("google", "geo/geoip/google"), ("netflix", "geo/geoip/netflix"),
     ("apple", "geo-lite/geoip/apple"),
+    ("valve", "asn/AS32590"),
     ("roblox", "asn/AS22697"),  # Roblox 游戏服务器网段（AS22697），2026-11-03 加
 ]
 
@@ -72,3 +73,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    from voice import update
+    update("rules")

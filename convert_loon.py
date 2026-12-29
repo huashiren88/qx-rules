@@ -32,3 +32,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+    from voice import update
+    update("loon")
