@@ -67,3 +67,9 @@ def update(folder):
     if mrs is not None:
         target.with_suffix(".mrs").write_bytes(mrs)
     target.write_text(content, encoding="utf-8", newline="\n")
+    if folder == "loon":
+        name = NAME + "-dual"
+        tcp = [f"AND,((PROTOCOL,TCP),(DEST-PORT,443),(IP-CIDR,{c},no-resolve))" for c in cidrs]
+        header = f"# NAME: {name}\n# SOURCE: {SOURCE}\n# TOTAL: {len(lines) + len(tcp)}\n"
+        Path(folder, name + ".list").write_text(header + "\n".join(lines + tcp) + "\n",
+                                                encoding="utf-8", newline="\n")

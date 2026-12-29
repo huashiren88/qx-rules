@@ -3,7 +3,7 @@
 GitHub Actions 每天运行一次（见 .github/workflows/update-loon.yml）。"""
 import os
 
-from convert import GEOSITE, GEOIP, fetch
+from convert import GEOSITE, GEOIP, fetch, foreign6, check_cn
 
 
 def write(name, lines, src):
@@ -27,10 +27,12 @@ def main():
         for c in fetch(path):
             kind = "IP-CIDR6" if ":" in c else "IP-CIDR"
             out.append(f"{kind},{c},no-resolve")
+        check_cn("loon", name, out)
         write(f"geoip-{name}", out, path)
 
 
 if __name__ == "__main__":
     main()
+    foreign6("loon", write)
     from voice import update
     update("loon")
