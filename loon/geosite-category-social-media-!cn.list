@@ -1,6 +1,6 @@
 # NAME: geosite-category-social-media-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-social-media-!cn
-# TOTAL: 625
+# TOTAL: 626
 DOMAIN-SUFFIX,9ineverse.com
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
@@ -624,5 +624,6 @@ DOMAIN,e122475.dscg.akamaiedge.net
 DOMAIN,fbcdn-a.akamaihd.net
 DOMAIN,licdn.cn.cdn20.com
 DOMAIN,linkedin.sc.omtrdc.net
+DOMAIN,o30969.ingest.us.sentry.io
 DOMAIN,stats.vk-portal.net
 DOMAIN,target.vk.com

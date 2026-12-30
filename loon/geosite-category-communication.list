@@ -1,6 +1,6 @@
 # NAME: geosite-category-communication
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-communication
-# TOTAL: 160
+# TOTAL: 161
 DOMAIN-SUFFIX,adsgram.ai
 DOMAIN-SUFFIX,airhorn.solutions
 DOMAIN-SUFFIX,airhornbot.com
@@ -119,6 +119,7 @@ DOMAIN-SUFFIX,slackb.com
 DOMAIN-SUFFIX,slackcertified.com
 DOMAIN-SUFFIX,slackdemo.com
 DOMAIN-SUFFIX,slackhq.com
+DOMAIN-SUFFIX,stel.com
 DOMAIN-SUFFIX,t.me
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,teamspeak-services.com
