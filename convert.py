@@ -11,14 +11,14 @@ GEOSITE = [
     "apple-intelligence", "apple@cn", "apple", "twitter", "instagram", "facebook", "tiktok", "disney",
     "spotify", "amazon@cn", "amazon", "paypal", "github", "category-cryptocurrency", "bilibili",
     "linkedin", "onedrive", "xbox", "google-scholar", "category-scholar-!cn",
-    "microsoft", "nvidia", "google", "fastly", "duolingo", "steam@cn", "steam",
+    "microsoft@cn", "microsoft", "nvidia", "google", "fastly", "duolingo", "steam@cn", "steam",
     "nintendo@cn", "nintendo", "epicgames", "playstation", "hbo", "mytvsuper",
     "bahamut", "primevideo", "talkatone", "category-emby", "category-communication",
     "category-social-media-!cn", "category-game-platforms-download", "xunlei",
     "speedtest", "category-speedtest", "tencent", "bytedance", "alibaba", "baidu",
     "xiaohongshu", "jd", "pinduoduo", "meituan", "kuaishou", "sina", "zhihu",
     "category-games@cn", "netease", "mihoyo", "taptap", "iqiyi", "youku", "douyu",
-    "huya", "huawei", "xiaomi", "category-pt", "category-public-tracker", "cn",
+    "huya", "huawei", "xiaomi", "category-pt", "category-public-tracker", "tracker", "cn",
     "reddit", "category-porn", "category-games", "category-ecommerce",
     "category-entertainment", "category-dev", "geolocation-!cn",
     # 国内大厂的海外业务（@!cn 标签，2026-11-01 加）：放在各公司直连规则前走代理
@@ -123,3 +123,5 @@ if __name__ == "__main__":
     foreign6("rules", write)
     from voice import update
     update("rules")
+    import downloads
+    downloads.update("rules")

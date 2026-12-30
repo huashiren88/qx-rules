@@ -36,3 +36,5 @@ if __name__ == "__main__":
     foreign6("loon", write)
     from voice import update
     update("loon")
+    import downloads
+    downloads.update("loon")

@@ -15,7 +15,7 @@ CORE = "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-li
 SHA256 = "1230ba33f77f9da3a79583a4ebaacf12c4fb61884a4e9f178e96ced3f685f72a"
 
 
-def compile_mrs(cidrs):
+def compile_mrs(cidrs, behavior="ipcidr"):
     with tempfile.TemporaryDirectory() as tmp:
         src, dst = Path(tmp, "ips.txt"), Path(tmp, "ips.mrs")
         src.write_text("\n".join(cidrs) + "\n", encoding="ascii")
@@ -28,7 +28,7 @@ def compile_mrs(cidrs):
             core = Path(tmp, "mihomo")
             core.write_bytes(gzip.decompress(data))
             core.chmod(0o700)
-        subprocess.run([core, "convert-ruleset", "ipcidr", "text", src, dst], check=True)
+        subprocess.run([core, "convert-ruleset", behavior, "text", src, dst], check=True)
         data = dst.read_bytes()
         if not data.startswith(b"\x28\xb5\x2f\xfd"):
             raise ValueError("invalid MRS")
