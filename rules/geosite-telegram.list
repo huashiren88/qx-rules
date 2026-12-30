@@ -1,12 +1,13 @@
 # NAME: geosite-telegram
 # SOURCE: MetaCubeX/meta-rules-dat geosite/telegram
-# TOTAL: 21
+# TOTAL: 22
 host-suffix, cdn-telegram.org, telegram
 host-suffix, comments.app, telegram
 host-suffix, contest.com, telegram
 host-suffix, fragment.com, telegram
 host-suffix, graph.org, telegram
 host-suffix, quiz.directory, telegram
+host-suffix, stel.com, telegram
 host-suffix, t.me, telegram
 host-suffix, tdesktop.com, telegram
 host-suffix, telega.one, telegram

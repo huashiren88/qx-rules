@@ -1,6 +1,6 @@
 # NAME: geosite-google-gemini
 # SOURCE: MetaCubeX/meta-rules-dat geosite/google-gemini
-# TOTAL: 61
+# TOTAL: 63
 host-suffix, ai.dev, google-gemini
 host-suffix, ai.google.dev, google-gemini
 host-suffix, ai.studio, google-gemini
@@ -30,6 +30,7 @@ host-suffix, notebooklm.google, google-gemini
 host-suffix, notebooklm.google.com, google-gemini
 host-suffix, opal.google, google-gemini
 host-suffix, opal.google.com, google-gemini
+host-suffix, stitch.google.com, google-gemini
 host-suffix, stitch.withgoogle.com, google-gemini
 host, aicode.clients.google.com, google-gemini
 host, aicode.clients6.google.com, google-gemini
@@ -60,5 +61,6 @@ host, notebooklm-pa.googleapis.com, google-gemini
 host, notebooklm.googleapis.com, google-gemini
 host, proactivebackend-pa.googleapis.com, google-gemini
 host, robinfrontend-pa.googleapis.com, google-gemini
+host, stitch.googleapis.com, google-gemini
 host, webchannel-alkalimakersuite-pa.clients.google.com, google-gemini
 host, webchannel-alkalimakersuite-pa.clients6.google.com, google-gemini

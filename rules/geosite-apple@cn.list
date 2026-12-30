@@ -1,6 +1,6 @@
 # NAME: geosite-apple@cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/apple@cn
-# TOTAL: 304
+# TOTAL: 305
 host-suffix, apple-appstore.cn, apple@cn
 host-suffix, apple-dns.cn, apple@cn
 host-suffix, apple-dns.com.cn, apple@cn
@@ -137,6 +137,7 @@ host, cstat.apple.com, apple@cn
 host, cstat.cdn-apple.com, apple@cn
 host, dd-cdn.origin-apple.com.akadns.net, apple@cn
 host, dejavu.apple.com, apple@cn
+host, device-config.pcms.apple.com, apple@cn
 host, devimages-cdn.apple.com, apple@cn
 host, devstreaming-cdn.apple.com, apple@cn
 host, discussionschinese.apple.com, apple@cn

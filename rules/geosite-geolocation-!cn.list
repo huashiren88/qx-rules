@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 26984
+# TOTAL: 27002
 host-suffix, 000webhost.com, geolocation-!cn
 host-suffix, 01.org, geolocation-!cn
 host-suffix, 02weqj32.com, geolocation-!cn
@@ -19728,6 +19728,7 @@ host-suffix, regex101.com, geolocation-!cn
 host-suffix, regiongold.com, geolocation-!cn
 host-suffix, registerhulu.com, geolocation-!cn
 host-suffix, registeridm.com, geolocation-!cn
+host-suffix, regprivate.ru, geolocation-!cn
 host-suffix, reiporno.com, geolocation-!cn
 host-suffix, relap.mail.ru, geolocation-!cn
 host-suffix, relateiq.com, geolocation-!cn
@@ -21699,6 +21700,7 @@ host-suffix, steelbrick.com, geolocation-!cn
 host-suffix, steemit.com, geolocation-!cn
 host-suffix, steezylist.com, geolocation-!cn
 host-suffix, steganos.com, geolocation-!cn
+host-suffix, stel.com, geolocation-!cn
 host-suffix, stellasora.global, geolocation-!cn
 host-suffix, stellasora.jp, geolocation-!cn
 host-suffix, stepdaughter.love, geolocation-!cn
@@ -23582,6 +23584,7 @@ host-suffix, v2.help, geolocation-!cn
 host-suffix, v2.hysteria.network, geolocation-!cn
 host-suffix, v2ex.co, geolocation-!cn
 host-suffix, v2ex.com, geolocation-!cn
+host-suffix, v2ex.pro, geolocation-!cn
 host-suffix, v2fly.org, geolocation-!cn
 host-suffix, v2ph.com, geolocation-!cn
 host-suffix, v2ray.com, geolocation-!cn
@@ -26319,11 +26322,16 @@ host-suffix, youtube.co.hu, geolocation-!cn
 host-suffix, youtube.co.id, geolocation-!cn
 host-suffix, youtube.co.il, geolocation-!cn
 host-suffix, youtube.co.in, geolocation-!cn
+host-suffix, youtube.co.it, geolocation-!cn
 host-suffix, youtube.co.jp, geolocation-!cn
 host-suffix, youtube.co.ke, geolocation-!cn
 host-suffix, youtube.co.kr, geolocation-!cn
 host-suffix, youtube.co.ma, geolocation-!cn
+host-suffix, youtube.co.me, geolocation-!cn
+host-suffix, youtube.co.ni, geolocation-!cn
+host-suffix, youtube.co.nl, geolocation-!cn
 host-suffix, youtube.co.nz, geolocation-!cn
+host-suffix, youtube.co.rs, geolocation-!cn
 host-suffix, youtube.co.th, geolocation-!cn
 host-suffix, youtube.co.tz, geolocation-!cn
 host-suffix, youtube.co.ug, geolocation-!cn
@@ -26341,6 +26349,7 @@ host-suffix, youtube.com.bo, geolocation-!cn
 host-suffix, youtube.com.br, geolocation-!cn
 host-suffix, youtube.com.by, geolocation-!cn
 host-suffix, youtube.com.co, geolocation-!cn
+host-suffix, youtube.com.cy, geolocation-!cn
 host-suffix, youtube.com.do, geolocation-!cn
 host-suffix, youtube.com.ec, geolocation-!cn
 host-suffix, youtube.com.ee, geolocation-!cn
@@ -26354,6 +26363,7 @@ host-suffix, youtube.com.hn, geolocation-!cn
 host-suffix, youtube.com.hr, geolocation-!cn
 host-suffix, youtube.com.jm, geolocation-!cn
 host-suffix, youtube.com.jo, geolocation-!cn
+host-suffix, youtube.com.kh, geolocation-!cn
 host-suffix, youtube.com.kw, geolocation-!cn
 host-suffix, youtube.com.lb, geolocation-!cn
 host-suffix, youtube.com.lv, geolocation-!cn
@@ -26386,6 +26396,7 @@ host-suffix, youtube.cr, geolocation-!cn
 host-suffix, youtube.cz, geolocation-!cn
 host-suffix, youtube.de, geolocation-!cn
 host-suffix, youtube.dk, geolocation-!cn
+host-suffix, youtube.ec, geolocation-!cn
 host-suffix, youtube.ee, geolocation-!cn
 host-suffix, youtube.es, geolocation-!cn
 host-suffix, youtube.fi, geolocation-!cn
@@ -26394,8 +26405,10 @@ host-suffix, youtube.ge, geolocation-!cn
 host-suffix, youtube.gr, geolocation-!cn
 host-suffix, youtube.gt, geolocation-!cn
 host-suffix, youtube.hk, geolocation-!cn
+host-suffix, youtube.hn, geolocation-!cn
 host-suffix, youtube.hr, geolocation-!cn
 host-suffix, youtube.hu, geolocation-!cn
+host-suffix, youtube.id, geolocation-!cn
 host-suffix, youtube.ie, geolocation-!cn
 host-suffix, youtube.in, geolocation-!cn
 host-suffix, youtube.iq, geolocation-!cn
@@ -26406,6 +26419,7 @@ host-suffix, youtube.jp, geolocation-!cn
 host-suffix, youtube.kr, geolocation-!cn
 host-suffix, youtube.kz, geolocation-!cn
 host-suffix, youtube.la, geolocation-!cn
+host-suffix, youtube.li, geolocation-!cn
 host-suffix, youtube.lk, geolocation-!cn
 host-suffix, youtube.lt, geolocation-!cn
 host-suffix, youtube.lu, geolocation-!cn
@@ -26447,6 +26461,7 @@ host-suffix, youtube.ua, geolocation-!cn
 host-suffix, youtube.ug, geolocation-!cn
 host-suffix, youtube.uy, geolocation-!cn
 host-suffix, youtube.vn, geolocation-!cn
+host-suffix, youtubebrandcast.com, geolocation-!cn
 host-suffix, youtubecisco.com, geolocation-!cn
 host-suffix, youtubeeducation.com, geolocation-!cn
 host-suffix, youtubefanfest.com, geolocation-!cn
@@ -26459,6 +26474,8 @@ host-suffix, youtubego.id, geolocation-!cn
 host-suffix, youtubego.in, geolocation-!cn
 host-suffix, youtubekids.com, geolocation-!cn
 host-suffix, youtubemobilesupport.com, geolocation-!cn
+host-suffix, youtubemusic.com, geolocation-!cn
+host-suffix, youtubetv.com, geolocation-!cn
 host-suffix, youversion.com, geolocation-!cn
 host-suffix, youversionapi.com, geolocation-!cn
 host-suffix, youwin.com, geolocation-!cn
@@ -26894,6 +26911,7 @@ host, ntppool2.time.nl, geolocation-!cn
 host, o1158394.ingest.us.sentry.io, geolocation-!cn
 host, o207216.ingest.sentry.io, geolocation-!cn
 host, o207216.ingest.us.sentry.io, geolocation-!cn
+host, o30969.ingest.us.sentry.io, geolocation-!cn
 host, o33249.ingest.sentry.io, geolocation-!cn
 host, o33249.ingest.us.sentry.io, geolocation-!cn
 host, o4504926511693824.ingest.sentry.io, geolocation-!cn

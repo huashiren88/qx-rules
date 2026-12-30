@@ -1,6 +1,6 @@
 # NAME: geosite-bytedance
 # SOURCE: MetaCubeX/meta-rules-dat geosite/bytedance
-# TOTAL: 949
+# TOTAL: 951
 host-suffix, 365yg.com, bytedance
 host-suffix, 99uri.cn, bytedance
 host-suffix, 99uri.com, bytedance
@@ -224,7 +224,9 @@ host-suffix, cache4ever.com, bytedance
 host-suffix, cache666.com, bytedance
 host-suffix, capcut.cn, bytedance
 host-suffix, capcut.com, bytedance
+host-suffix, capcutapi.com, bytedance
 host-suffix, capcutcdn-us.com, bytedance
+host-suffix, capcutstatic.com, bytedance
 host-suffix, cdnbuild.com, bytedance
 host-suffix, cdnbuild.net, bytedance
 host-suffix, cdndns1.com, bytedance

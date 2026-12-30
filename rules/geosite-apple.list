@@ -1,6 +1,6 @@
 # NAME: geosite-apple
 # SOURCE: MetaCubeX/meta-rules-dat geosite/apple
-# TOTAL: 1668
+# TOTAL: 1669
 host-suffix, 100beatscheap.com, apple
 host-suffix, 12diasdepresentesdeitunes.com, apple
 host-suffix, 12diasderegalosdeitunes.cl, apple
@@ -1498,6 +1498,7 @@ host, cstat.apple.com, apple
 host, cstat.cdn-apple.com, apple
 host, dd-cdn.origin-apple.com.akadns.net, apple
 host, dejavu.apple.com, apple
+host, device-config.pcms.apple.com, apple
 host, devimages-cdn.apple.com, apple
 host, devstreaming-cdn.apple.com, apple
 host, discussionschinese.apple.com, apple
