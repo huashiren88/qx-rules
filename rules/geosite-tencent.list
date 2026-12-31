@@ -1,6 +1,6 @@
 # NAME: geosite-tencent
 # SOURCE: MetaCubeX/meta-rules-dat geosite/tencent
-# TOTAL: 689
+# TOTAL: 691
 host-suffix, 17roco.com, tencent
 host-suffix, 97ting.com, tencent
 host-suffix, acctdns.com, tencent
@@ -553,6 +553,7 @@ host-suffix, tencentcloud.com, tencent
 host-suffix, tencentcloudapi.com, tencent
 host-suffix, tencentcloudclub.com, tencent
 host-suffix, tencentcloudcr.com, tencent
+host-suffix, tencentcloudmaas.com, tencent
 host-suffix, tencentcloudmarket.com, tencent
 host-suffix, tencentcloudns.com, tencent
 host-suffix, tencentcloudsec.com, tencent
@@ -572,6 +573,7 @@ host-suffix, tencentelasticsearch.com, tencent
 host-suffix, tencentgames.com, tencent
 host-suffix, tencentid.com, tencent
 host-suffix, tencentidentity.com, tencent
+host-suffix, tencentmaas.com, tencent
 host-suffix, tencentmiying.com, tencent
 host-suffix, tencentmusic.com, tencent
 host-suffix, tencentproxy.com, tencent

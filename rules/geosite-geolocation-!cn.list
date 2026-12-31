@@ -1,6 +1,6 @@
 # NAME: geosite-geolocation-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/geolocation-!cn
-# TOTAL: 27002
+# TOTAL: 27013
 host-suffix, 000webhost.com, geolocation-!cn
 host-suffix, 01.org, geolocation-!cn
 host-suffix, 02weqj32.com, geolocation-!cn
@@ -924,10 +924,13 @@ host-suffix, adpl.org.hk, geolocation-!cn
 host-suffix, adporn.cc, geolocation-!cn
 host-suffix, adpornu.xyz, geolocation-!cn
 host-suffix, ads-api.duolingo.com, geolocation-!cn
+host-suffix, ads-api.tiktok.com, geolocation-!cn
 host-suffix, ads-pixiv.net, geolocation-!cn
+host-suffix, ads-sg.tiktok.com, geolocation-!cn
 host-suffix, ads-twitter.com, geolocation-!cn
 host-suffix, ads-twitter.com, geolocation-!cn
 host-suffix, ads.sber.ru, geolocation-!cn
+host-suffix, ads.tiktok.com, geolocation-!cn
 host-suffix, ads.viqeo.tv, geolocation-!cn
 host-suffix, ads.yahoo.com, geolocation-!cn
 host-suffix, ads.yandex.ru, geolocation-!cn
@@ -1739,6 +1742,7 @@ host-suffix, analscreen.com, geolocation-!cn
 host-suffix, analtime.org, geolocation-!cn
 host-suffix, analvids.com, geolocation-!cn
 host-suffix, analytics-alv.google.com, geolocation-!cn
+host-suffix, analytics-sg.tiktok.com, geolocation-!cn
 host-suffix, analytics.cloud.unity3d.com, geolocation-!cn
 host-suffix, analytics.facebook.com, geolocation-!cn
 host-suffix, analytics.tiktok.com, geolocation-!cn
@@ -2250,6 +2254,7 @@ host-suffix, applexpo.net, geolocation-!cn
 host-suffix, applezh.com, geolocation-!cn
 host-suffix, applf.com, geolocation-!cn
 host-suffix, applfe.com, geolocation-!cn
+host-suffix, applicationinsights.azure.com, geolocation-!cn
 host-suffix, applicationinsights.io, geolocation-!cn
 host-suffix, applicationinsights.net, geolocation-!cn
 host-suffix, applle.com, geolocation-!cn
@@ -12410,7 +12415,6 @@ host-suffix, imtagram.com, geolocation-!cn
 host-suffix, imtintl.com, geolocation-!cn
 host-suffix, imzog.com, geolocation-!cn
 host-suffix, in-bank.ru, geolocation-!cn
-host-suffix, in.applicationinsights.azure.com, geolocation-!cn
 host-suffix, inaporn.com, geolocation-!cn
 host-suffix, inasian.club, geolocation-!cn
 host-suffix, inbox.ru, geolocation-!cn
@@ -12573,6 +12577,7 @@ host-suffix, instgram.com, geolocation-!cn
 host-suffix, institut-tibetain.org, geolocation-!cn
 host-suffix, instituteofwar.org, geolocation-!cn
 host-suffix, insuyo.xyz, geolocation-!cn
+host-suffix, int-azure-api.net, geolocation-!cn
 host-suffix, intagram.com, geolocation-!cn
 host-suffix, intagrm.com, geolocation-!cn
 host-suffix, intc.com, geolocation-!cn
@@ -16431,6 +16436,7 @@ host-suffix, namethatporn.com, geolocation-!cn
 host-suffix, namethatpornad.com, geolocation-!cn
 host-suffix, namu.wiki, geolocation-!cn
 host-suffix, nan-net.com, geolocation-!cn
+host-suffix, nano.org, geolocation-!cn
 host-suffix, nanopool.org, geolocation-!cn
 host-suffix, nantobank.co.jp, geolocation-!cn
 host-suffix, nanyang.com, geolocation-!cn
@@ -21628,6 +21634,7 @@ host-suffix, starlink.com, geolocation-!cn
 host-suffix, starott.com, geolocation-!cn
 host-suffix, starp2p.com, geolocation-!cn
 host-suffix, starplus.com, geolocation-!cn
+host-suffix, starrails.com, geolocation-!cn
 host-suffix, starship-ent.com, geolocation-!cn
 host-suffix, starsze.icu, geolocation-!cn
 host-suffix, start.com, geolocation-!cn
@@ -23528,6 +23535,7 @@ host-suffix, ustream.tv, geolocation-!cn
 host-suffix, usvimosquito.com, geolocation-!cn
 host-suffix, usvimosquitoproject.com, geolocation-!cn
 host-suffix, utdstc.com, geolocation-!cn
+host-suffix, utopia.cool, geolocation-!cn
 host-suffix, utopianpal.com, geolocation-!cn
 host-suffix, uug22.com, geolocation-!cn
 host-suffix, uug23.com, geolocation-!cn
@@ -24244,6 +24252,7 @@ host-suffix, vmwsalesrewards.com, geolocation-!cn
 host-suffix, vmwservices.com, geolocation-!cn
 host-suffix, vmwxw.com, geolocation-!cn
 host-suffix, vnanchoi.ca, geolocation-!cn
+host-suffix, vneshtbank.ru, geolocation-!cn
 host-suffix, vnet.link, geolocation-!cn
 host-suffix, vnware.net, geolocation-!cn
 host-suffix, voa.gov, geolocation-!cn
@@ -25008,6 +25017,7 @@ host-suffix, wilsoncenter.org, geolocation-!cn
 host-suffix, wimpmusic.com, geolocation-!cn
 host-suffix, windows, geolocation-!cn
 host-suffix, windows-int.net, geolocation-!cn
+host-suffix, windows-ppe.net, geolocation-!cn
 host-suffix, windows.com, geolocation-!cn
 host-suffix, windows.net, geolocation-!cn
 host-suffix, windows.nl, geolocation-!cn
@@ -26763,6 +26773,7 @@ host, adblogger.vk.ru, geolocation-!cn
 host, adeventtracker.spotify.com, geolocation-!cn
 host, adfstat.yandex.ru, geolocation-!cn
 host, adobeereg.com, geolocation-!cn
+host, ads-api.twitter.com, geolocation-!cn
 host, ads-gate.wildberries.ru, geolocation-!cn
 host, ads-img.mozilla.org, geolocation-!cn
 host, ads-integration.rustore.ru, geolocation-!cn
@@ -26852,7 +26863,6 @@ host, courses.myecnu.org, geolocation-!cn
 host, crl.versign.net, geolocation-!cn
 host, databank.worldbank.org, geolocation-!cn
 host, datarouter.apps.netherrealm.com, geolocation-!cn
-host, dc.applicationinsights.azure.com, geolocation-!cn
 host, dc.services.visualstudio.com, geolocation-!cn
 host, deribit.cdn.prismic.io, geolocation-!cn
 host, deutschewelle.h-cdn.com, geolocation-!cn
@@ -26881,7 +26891,6 @@ host, informer.yandex.ru, geolocation-!cn
 host, licdn.cn.cdn20.com, geolocation-!cn
 host, link.theplatform.com, geolocation-!cn
 host, live-patreon-marketing.pantheonsite.io, geolocation-!cn
-host, live.applicationinsights.azure.com, geolocation-!cn
 host, log.strm.yandex.ru, geolocation-!cn
 host, loyalnost-adv.ozon.ru, geolocation-!cn
 host, marketing-info.wildberries.ru, geolocation-!cn
@@ -26973,6 +26982,8 @@ host, stats.dev.telega.info, geolocation-!cn
 host, stats.rustore.ru, geolocation-!cn
 host, stats.telega.info, geolocation-!cn
 host, stats.vk-portal.net, geolocation-!cn
+host, stats.wordpress.com, geolocation-!cn
+host, stats.wp.com, geolocation-!cn
 host, stdtime.gov.hk, geolocation-!cn
 host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, geolocation-!cn
 host, supercell.helpshift.com, geolocation-!cn

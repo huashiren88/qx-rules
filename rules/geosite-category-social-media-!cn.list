@@ -1,6 +1,6 @@
 # NAME: geosite-category-social-media-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-social-media-!cn
-# TOTAL: 626
+# TOTAL: 629
 host-suffix, 9ineverse.com, category-social-media-!cn
 host-suffix, aboutfacebook.com, category-social-media-!cn
 host-suffix, accessfacebookfromschool.com, category-social-media-!cn
@@ -13,6 +13,7 @@ host-suffix, acheterfollowersinstagram.com, category-social-media-!cn
 host-suffix, ads-twitter.com, category-social-media-!cn
 host-suffix, adv.vk.com, category-social-media-!cn
 host-suffix, advancediddetection.com, category-social-media-!cn
+host-suffix, alive.bar, category-social-media-!cn
 host-suffix, analytics.facebook.com, category-social-media-!cn
 host-suffix, analytics.vk.com, category-social-media-!cn
 host-suffix, apiok.ru, category-social-media-!cn
@@ -565,6 +566,7 @@ host-suffix, twttr.net, category-social-media-!cn
 host-suffix, twvid.com, category-social-media-!cn
 host-suffix, userapi.com, category-social-media-!cn
 host-suffix, userapi.ru, category-social-media-!cn
+host-suffix, utopia.cool, category-social-media-!cn
 host-suffix, viewpointsfromfacebook.com, category-social-media-!cn
 host-suffix, vine.co, category-social-media-!cn
 host-suffix, vk-analytics.ru, category-social-media-!cn
@@ -615,6 +617,7 @@ host-suffix, zuckerberg.com, category-social-media-!cn
 host-suffix, zuckerberg.net, category-social-media-!cn
 host, adblogger.vk.com, category-social-media-!cn
 host, adblogger.vk.ru, category-social-media-!cn
+host, ads-api.twitter.com, category-social-media-!cn
 host, ads.vk.com, category-social-media-!cn
 host, ads.vk.ru, category-social-media-!cn
 host, adv.vk.ru, category-social-media-!cn

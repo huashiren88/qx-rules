@@ -1,6 +1,6 @@
 # NAME: geosite-cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/cn
-# TOTAL: 108671
+# TOTAL: 108686
 host-suffix, 0.zone, cn
 host-suffix, 00.net, cn
 host-suffix, 000.link, cn
@@ -10611,6 +10611,10 @@ host-suffix, allptt.com, cn
 host-suffix, allrace.com, cn
 host-suffix, allred.vip, cn
 host-suffix, allsafeip.com, cn
+host-suffix, allsaints.group, cn
+host-suffix, allsaints.site, cn
+host-suffix, allsaints.tv, cn
+host-suffix, allsaintsm.com, cn
 host-suffix, allsaintsmusic.com, cn
 host-suffix, allschool.com, cn
 host-suffix, allschoolcdn.com, cn
@@ -11865,6 +11869,9 @@ host-suffix, aso100.com, cn
 host-suffix, aso114.com, cn
 host-suffix, aso120.com, cn
 host-suffix, asoasm.com, cn
+host-suffix, asofme.com, cn
+host-suffix, asofone.com, cn
+host-suffix, asofone.xyz, cn
 host-suffix, asosde.com, cn
 host-suffix, asosoaiid.com, cn
 host-suffix, asp168.com, cn
@@ -12745,6 +12752,7 @@ host-suffix, baiduwebgame.com, cn
 host-suffix, baiduxiaodai.com, cn
 host-suffix, baiduxiaoshuo.com, cn
 host-suffix, baiduyangguang.org, cn
+host-suffix, baiduyijian.com, cn
 host-suffix, baiduyun.com, cn
 host-suffix, baiduyun.wiki, cn
 host-suffix, baiduyuncdn.com, cn
@@ -18126,6 +18134,7 @@ host-suffix, cddq120.com, cn
 host-suffix, cddscj.com, cn
 host-suffix, cddsgk.com, cn
 host-suffix, cddwlkj.com, cn
+host-suffix, cddyjy.com, cn
 host-suffix, cdeaa.com, cn
 host-suffix, cdedu.com, cn
 host-suffix, cdeledu.com, cn
@@ -18864,6 +18873,7 @@ host-suffix, cgreentown.com, cn
 host-suffix, cgris.net, cn
 host-suffix, cgrpark.com, cn
 host-suffix, cgrzzl.com, cn
+host-suffix, cgsan.com, cn
 host-suffix, cgsec.com, cn
 host-suffix, cgsfusion.com, cn
 host-suffix, cgsoft.net, cn
@@ -25314,6 +25324,7 @@ host-suffix, cyrx.com, cn
 host-suffix, cys.world, cn
 host-suffix, cysq.com, cn
 host-suffix, cystool.com, cn
+host-suffix, cysuo.com, cn
 host-suffix, cyswkj.com, cn
 host-suffix, cyswxa.com, cn
 host-suffix, cysy-cn.com, cn
@@ -28489,6 +28500,7 @@ host-suffix, doubaninfo.com, cn
 host-suffix, doubanio.com, cn
 host-suffix, doubao-dev.com, cn
 host-suffix, doubao.com, cn
+host-suffix, doubao.link, cn
 host-suffix, doubaoapps.com, cn
 host-suffix, doubaocdn.com, cn
 host-suffix, doubaozhidao.com, cn
@@ -55304,6 +55316,7 @@ host-suffix, kdcloud.com, cn
 host-suffix, kdclub.net, cn
 host-suffix, kdcnu.com, cn
 host-suffix, kdf.ink, cn
+host-suffix, kdgalaxy.com, cn
 host-suffix, kdgcsoft.com, cn
 host-suffix, kdhaf.com, cn
 host-suffix, kdhj-edu.net, cn
@@ -71901,6 +71914,7 @@ host-suffix, qianwa.com, cn
 host-suffix, qianwanku.com, cn
 host-suffix, qianwen.com, cn
 host-suffix, qianwenai.com, cn
+host-suffix, qianwenaiapi.com, cn
 host-suffix, qianxiangbank.com, cn
 host-suffix, qianxibj.net, cn
 host-suffix, qianximiye.com, cn
@@ -85323,6 +85337,7 @@ host-suffix, tencentcloudga030.net, cn
 host-suffix, tencentcloudipv6.com, cn
 host-suffix, tencentcloudlab.com, cn
 host-suffix, tencentcloudlive.com, cn
+host-suffix, tencentcloudmaas.com, cn
 host-suffix, tencentcloudmarket.com, cn
 host-suffix, tencentcloudmq.com, cn
 host-suffix, tencentcloudns.com, cn

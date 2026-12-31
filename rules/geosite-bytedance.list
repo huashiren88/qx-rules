@@ -1,6 +1,6 @@
 # NAME: geosite-bytedance
 # SOURCE: MetaCubeX/meta-rules-dat geosite/bytedance
-# TOTAL: 951
+# TOTAL: 956
 host-suffix, 365yg.com, bytedance
 host-suffix, 99uri.cn, bytedance
 host-suffix, 99uri.com, bytedance
@@ -14,6 +14,9 @@ host-suffix, activity04.com, bytedance
 host-suffix, activity05.com, bytedance
 host-suffix, activitybyte.com, bytedance
 host-suffix, ad.toutiao.com, bytedance
+host-suffix, ads-api.tiktok.com, bytedance
+host-suffix, ads-sg.tiktok.com, bytedance
+host-suffix, ads.tiktok.com, bytedance
 host-suffix, ai-guardrail.com, bytedance
 host-suffix, ai-guardrail.com.cn, bytedance
 host-suffix, ai-kaleidoscope.com, bytedance
@@ -27,6 +30,7 @@ host-suffix, ali-restore.net, bytedance
 host-suffix, amemv.cn, bytedance
 host-suffix, amemv.com, bytedance
 host-suffix, amemv.net, bytedance
+host-suffix, analytics-sg.tiktok.com, bytedance
 host-suffix, analytics.tiktok.com, bytedance
 host-suffix, anycross.com, bytedance
 host-suffix, api-building.fun, bytedance
@@ -276,6 +280,7 @@ host-suffix, dongchedi.com, bytedance
 host-suffix, dongchediapp.com, bytedance
 host-suffix, doubao-dev.com, bytedance
 host-suffix, doubao.com, bytedance
+host-suffix, doubao.link, bytedance
 host-suffix, doubaoapps.com, bytedance
 host-suffix, doubaocdn.com, bytedance
 host-suffix, doubo03.com, bytedance

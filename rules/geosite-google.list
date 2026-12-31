@@ -1,6 +1,6 @@
 # NAME: geosite-google
 # SOURCE: MetaCubeX/meta-rules-dat geosite/google
-# TOTAL: 983
+# TOTAL: 984
 host-suffix, 0emm.com, google
 host-suffix, 1e100.net, google
 host-suffix, 1ucrs.com, google
@@ -253,6 +253,7 @@ host-suffix, google-analytics.com, google
 host-suffix, google-syndication.com, google
 host-suffix, google.ad, google
 host-suffix, google.ae, google
+host-suffix, google.ai, google
 host-suffix, google.al, google
 host-suffix, google.am, google
 host-suffix, google.as, google

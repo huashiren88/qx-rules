@@ -1,6 +1,6 @@
 # NAME: geosite-microsoft
 # SOURCE: MetaCubeX/meta-rules-dat geosite/microsoft
-# TOTAL: 713
+# TOTAL: 714
 host-suffix, 1drv.com, microsoft
 host-suffix, 1drv.ms, microsoft
 host-suffix, 21vbc.com, microsoft
@@ -17,6 +17,7 @@ host-suffix, api-extractor.com, microsoft
 host-suffix, apihub-internal.cn, microsoft
 host-suffix, apisof.net, microsoft
 host-suffix, appcenter.ms, microsoft
+host-suffix, applicationinsights.azure.com, microsoft
 host-suffix, applicationinsights.io, microsoft
 host-suffix, applicationinsights.net, microsoft
 host-suffix, appserviceenvironment.cn, microsoft
@@ -90,6 +91,7 @@ host-suffix, azurecosmosdb.info, microsoft
 host-suffix, azurecosmosdb.net, microsoft
 host-suffix, azurecr-test.cn, microsoft
 host-suffix, azurecr.cn, microsoft
+host-suffix, azurecr.io, microsoft
 host-suffix, azuredatabricks.net, microsoft
 host-suffix, azuredevopslaunch.com, microsoft
 host-suffix, azuredigitaltwin.com, microsoft
@@ -249,9 +251,9 @@ host-suffix, ie11.com, microsoft
 host-suffix, ie8.co, microsoft
 host-suffix, ie9.com, microsoft
 host-suffix, imaginecup.pl, microsoft
-host-suffix, in.applicationinsights.azure.com, microsoft
 host-suffix, ingads.com, microsoft
 host-suffix, insiderdevtour.com, microsoft
+host-suffix, int-azure-api.net, microsoft
 host-suffix, internetexplorer.co, microsoft
 host-suffix, internetexplorer.com, microsoft
 host-suffix, intunewiki.com, microsoft
@@ -603,6 +605,7 @@ host-suffix, wbd.ms, microsoft
 host-suffix, what-fan.net, microsoft
 host-suffix, windows, microsoft
 host-suffix, windows-int.net, microsoft
+host-suffix, windows-ppe.net, microsoft
 host-suffix, windows.com, microsoft
 host-suffix, windows.net, microsoft
 host-suffix, windows.nl, microsoft
@@ -655,7 +658,6 @@ host, collaborateppe.download.prss.microsoft.com, microsoft
 host, copilot-telemetry-service.githubusercontent.com, microsoft
 host, copilot-telemetry.githubusercontent.com, microsoft
 host, ctldl.windowsupdate.com, microsoft
-host, dc.applicationinsights.azure.com, microsoft
 host, dc.services.visualstudio.com, microsoft
 host, developer.microsoft.com, microsoft
 host, download.microsoft.com, microsoft
@@ -676,7 +678,6 @@ host, itacademy.download.prss.microsoft.com, microsoft
 host, itacademyuat.download.prss.microsoft.com, microsoft
 host, lex.download.prss.microsoft.com, microsoft
 host, lexuat.download.prss.microsoft.com, microsoft
-host, live.applicationinsights.azure.com, microsoft
 host, mbs.download.prss.microsoft.com, microsoft
 host, mpnbenefits.download.prss.microsoft.com, microsoft
 host, mpnbenefitsrtl.download.prss.microsoft.com, microsoft

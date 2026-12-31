@@ -1,6 +1,6 @@
 # NAME: geosite-alibaba
 # SOURCE: MetaCubeX/meta-rules-dat geosite/alibaba
-# TOTAL: 467
+# TOTAL: 469
 host-suffix, 11222.cn, alibaba
 host-suffix, 1688.com, alibaba
 host-suffix, 25pp.com, alibaba
@@ -176,6 +176,7 @@ host-suffix, cdngslb.com, alibaba
 host-suffix, cheng.xin, alibaba
 host-suffix, cloudeagle.cn, alibaba
 host-suffix, cn-beijing.aliyuncs.com, alibaba
+host-suffix, cn-beijing.maas.aliyuncs.com, alibaba
 host-suffix, cn-chengdu.aliyuncs.com, alibaba
 host-suffix, cn-guangzhou.aliyuncs.com, alibaba
 host-suffix, cn-hangzhou.aliyuncs.com, alibaba
@@ -187,6 +188,7 @@ host-suffix, cnzz.com, alibaba
 host-suffix, cueme.cn, alibaba
 host-suffix, damai.cn, alibaba
 host-suffix, danniao.com, alibaba
+host-suffix, dashscope.aliyuncs.com, alibaba
 host-suffix, dayu.com, alibaba
 host-suffix, ddurl.to, alibaba
 host-suffix, dfkhgj.com, alibaba

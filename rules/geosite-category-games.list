@@ -1,6 +1,6 @@
 # NAME: geosite-category-games
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-games
-# TOTAL: 1216
+# TOTAL: 1217
 host-suffix, 100classicbooks.com, category-games
 host-suffix, 123u.com, category-games
 host-suffix, 17173.com, category-games
@@ -857,6 +857,7 @@ host-suffix, starcraft.com, category-games
 host-suffix, starcraft2.com, category-games
 host-suffix, starfox.com, category-games
 host-suffix, stargazer-games.com, category-games
+host-suffix, starrails.com, category-games
 host-suffix, starwarsbattlefront.com, category-games
 host-suffix, starwarsbattlefront2.com, category-games
 host-suffix, starwarsfallenorder.com, category-games

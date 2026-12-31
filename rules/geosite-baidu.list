@@ -1,11 +1,12 @@
 # NAME: geosite-baidu
 # SOURCE: MetaCubeX/meta-rules-dat geosite/baidu
-# TOTAL: 132
+# TOTAL: 136
 host-suffix, 91.com, baidu
 host-suffix, adscdn.baidu.com, baidu
 host-suffix, adx.xiaodutv.com, baidu
 host-suffix, afd.baidu.com, baidu
 host-suffix, afdconf.baidu.com, baidu
+host-suffix, aipage.cn, baidu
 host-suffix, aipage.com, baidu
 host-suffix, antpcdn.com, baidu
 host-suffix, apollo.auto, baidu
@@ -22,6 +23,7 @@ host-suffix, baidubcr.com, baidu
 host-suffix, baiducontent.com, baidu
 host-suffix, baidupcs.com, baidu
 host-suffix, baidustatic.com, baidu
+host-suffix, baiduyijian.com, baidu
 host-suffix, baiduyuncdn.cn, baidu
 host-suffix, baiduyuncdn.com, baidu
 host-suffix, baiduyuncdn.net, baidu
@@ -32,6 +34,7 @@ host-suffix, bce-cdn.cn, baidu
 host-suffix, bce-cdn.com, baidu
 host-suffix, bce-cdn.net, baidu
 host-suffix, bcebos.com, baidu
+host-suffix, bcehost.com, baidu
 host-suffix, bcelive.com, baidu
 host-suffix, bdcloudapi.com, baidu
 host-suffix, bdimg.com, baidu
@@ -53,6 +56,7 @@ host-suffix, cpro.baidu.com, baidu
 host-suffix, cpro.baidustatic.com, baidu
 host-suffix, cpu.baidu.com, baidu
 host-suffix, cstm.baidu.com, baidu
+host-suffix, cysuo.com, baidu
 host-suffix, dlnel.com, baidu
 host-suffix, dlnel.org, baidu
 host-suffix, drmcmm.baidu.com, baidu

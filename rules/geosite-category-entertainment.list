@@ -1,6 +1,6 @@
 # NAME: geosite-category-entertainment
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-entertainment
-# TOTAL: 2198
+# TOTAL: 2206
 host-suffix, 100classicbooks.com, category-entertainment
 host-suffix, 112263.com, category-entertainment
 host-suffix, 12diasdepresentesdeitunes.com, category-entertainment
@@ -56,7 +56,10 @@ host-suffix, activematter.game, category-entertainment
 host-suffix, activision.com, category-entertainment
 host-suffix, activisionblizzard.com, category-entertainment
 host-suffix, activisionblizzardmedia.com, category-entertainment
+host-suffix, ads-api.tiktok.com, category-entertainment
 host-suffix, ads-pixiv.net, category-entertainment
+host-suffix, ads-sg.tiktok.com, category-entertainment
+host-suffix, ads.tiktok.com, category-entertainment
 host-suffix, ads.youtube.com, category-entertainment
 host-suffix, adventuresbydisney.com, category-entertainment
 host-suffix, adx.promo, category-entertainment
@@ -85,6 +88,7 @@ host-suffix, amebaowndme.com, category-entertainment
 host-suffix, ameblo.jp, category-entertainment
 host-suffix, amediateka.ru, category-entertainment
 host-suffix, amiibo.com, category-entertainment
+host-suffix, analytics-sg.tiktok.com, category-entertainment
 host-suffix, analytics.tiktok.com, category-entertainment
 host-suffix, angelbeats.jp, category-entertainment
 host-suffix, anigema.jp, category-entertainment
@@ -1417,6 +1421,7 @@ host-suffix, starfox.com, category-entertainment
 host-suffix, stargazer-games.com, category-entertainment
 host-suffix, starott.com, category-entertainment
 host-suffix, starplus.com, category-entertainment
+host-suffix, starrails.com, category-entertainment
 host-suffix, start.ru, category-entertainment
 host-suffix, starwars.com, category-entertainment
 host-suffix, starwarsbattlefront.com, category-entertainment
@@ -1458,6 +1463,8 @@ host-suffix, stellasora.global, category-entertainment
 host-suffix, stellasora.jp, category-entertainment
 host-suffix, streamingdisney.net, category-entertainment
 host-suffix, subscene.com, category-entertainment
+host-suffix, suno.ai, category-entertainment
+host-suffix, suno.com, category-entertainment
 host-suffix, supercell.com, category-entertainment
 host-suffix, supercell.net, category-entertainment
 host-suffix, supercellcreators.com, category-entertainment
@@ -1957,6 +1964,7 @@ host, d1fijc56o1fzod.cloudfront.net, category-entertainment
 host, d1g1f25tn8m2e6.cloudfront.net, category-entertainment
 host, d1k2us671qcoau.cloudfront.net, category-entertainment
 host, d1m7jfoe9zdc1j.cloudfront.net, category-entertainment
+host, d1mgq2hv32qvw2.cloudfront.net, category-entertainment
 host, d1mhjrowxxagfy.cloudfront.net, category-entertainment
 host, d1ndex63qxojbr.cloudfront.net, category-entertainment
 host, d1nu566dreq9vj.cloudfront.net, category-entertainment

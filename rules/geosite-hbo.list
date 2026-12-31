@@ -1,6 +1,6 @@
 # NAME: geosite-hbo
 # SOURCE: MetaCubeX/meta-rules-dat geosite/hbo
-# TOTAL: 65
+# TOTAL: 66
 host-suffix, beforeigners.com, hbo
 host-suffix, brightline.tv, hbo
 host-suffix, cinemax.com, hbo
@@ -66,3 +66,4 @@ host-suffix, homeboxoffice.com, hbo
 host-suffix, max.com, hbo
 host-suffix, maxgo.com, hbo
 host-suffix, redbyhbo.com, hbo
+host, d1mgq2hv32qvw2.cloudfront.net, hbo
