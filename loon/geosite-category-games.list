@@ -1,6 +1,6 @@
 # NAME: geosite-category-games
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-games
-# TOTAL: 1216
+# TOTAL: 1217
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,17173.com
@@ -857,6 +857,7 @@ DOMAIN-SUFFIX,starcraft.com
 DOMAIN-SUFFIX,starcraft2.com
 DOMAIN-SUFFIX,starfox.com
 DOMAIN-SUFFIX,stargazer-games.com
+DOMAIN-SUFFIX,starrails.com
 DOMAIN-SUFFIX,starwarsbattlefront.com
 DOMAIN-SUFFIX,starwarsbattlefront2.com
 DOMAIN-SUFFIX,starwarsfallenorder.com

@@ -1,6 +1,6 @@
 # NAME: geosite-hbo
 # SOURCE: MetaCubeX/meta-rules-dat geosite/hbo
-# TOTAL: 65
+# TOTAL: 66
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com
@@ -66,3 +66,4 @@ DOMAIN-SUFFIX,homeboxoffice.com
 DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,maxgo.com
 DOMAIN-SUFFIX,redbyhbo.com
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
