@@ -1,6 +1,6 @@
 # NAME: geosite-alibaba
 # SOURCE: MetaCubeX/meta-rules-dat geosite/alibaba
-# TOTAL: 469
+# TOTAL: 470
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,1688.com
 DOMAIN-SUFFIX,25pp.com
@@ -209,6 +209,7 @@ DOMAIN-SUFFIX,dratio.com
 DOMAIN-SUFFIX,dualstack-logs.amap.com
 DOMAIN-SUFFIX,duanqu.com
 DOMAIN-SUFFIX,e.stat.ykimg.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,ele.to
 DOMAIN-SUFFIX,eleme.cn
