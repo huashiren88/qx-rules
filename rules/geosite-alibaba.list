@@ -1,6 +1,6 @@
 # NAME: geosite-alibaba
 # SOURCE: MetaCubeX/meta-rules-dat geosite/alibaba
-# TOTAL: 469
+# TOTAL: 470
 host-suffix, 11222.cn, alibaba
 host-suffix, 1688.com, alibaba
 host-suffix, 25pp.com, alibaba
@@ -209,6 +209,7 @@ host-suffix, dratio.com, alibaba
 host-suffix, dualstack-logs.amap.com, alibaba
 host-suffix, duanqu.com, alibaba
 host-suffix, e.stat.ykimg.com, alibaba
+host-suffix, effirst.com, alibaba
 host-suffix, ele.me, alibaba
 host-suffix, ele.to, alibaba
 host-suffix, eleme.cn, alibaba

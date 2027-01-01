@@ -1,6 +1,6 @@
 # NAME: geosite-category-ai-!cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-ai-!cn
-# TOTAL: 256
+# TOTAL: 257
 host-suffix, agentclientprotocol.com, category-ai-!cn
 host-suffix, ai.dev, category-ai-!cn
 host-suffix, ai.google.dev, category-ai-!cn
@@ -198,6 +198,7 @@ host-suffix, v0.dev, category-ai-!cn
 host-suffix, vibes.ai, category-ai-!cn
 host-suffix, windsurf.build, category-ai-!cn
 host-suffix, windsurf.com, category-ai-!cn
+host-suffix, workbuddy.ai, category-ai-!cn
 host-suffix, x.ai, category-ai-!cn
 host-suffix, youmind.ai, category-ai-!cn
 host-suffix, youmind.com, category-ai-!cn

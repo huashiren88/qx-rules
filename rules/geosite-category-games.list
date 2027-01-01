@@ -1,6 +1,6 @@
 # NAME: geosite-category-games
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-games
-# TOTAL: 1217
+# TOTAL: 1218
 host-suffix, 100classicbooks.com, category-games
 host-suffix, 123u.com, category-games
 host-suffix, 17173.com, category-games
@@ -133,6 +133,7 @@ host-suffix, blox.com, category-games
 host-suffix, bluearchive-cn.com, category-games
 host-suffix, bluearchive.jp, category-games
 host-suffix, blz-contentstack.com, category-games
+host-suffix, blzstatic.com, category-games
 host-suffix, bohemia.net, category-games
 host-suffix, boombeach.com, category-games
 host-suffix, bowsersinsidestory.com, category-games

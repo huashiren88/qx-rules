@@ -1,6 +1,6 @@
 # NAME: geosite-category-entertainment
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-entertainment
-# TOTAL: 2206
+# TOTAL: 2207
 host-suffix, 100classicbooks.com, category-entertainment
 host-suffix, 112263.com, category-entertainment
 host-suffix, 12diasdepresentesdeitunes.com, category-entertainment
@@ -174,6 +174,7 @@ host-suffix, blubrry.com, category-entertainment
 host-suffix, bluearchive-cn.com, category-entertainment
 host-suffix, bluearchive.jp, category-entertainment
 host-suffix, blz-contentstack.com, category-entertainment
+host-suffix, blzstatic.com, category-entertainment
 host-suffix, bnxz.net, category-entertainment
 host-suffix, bohemia.net, category-entertainment
 host-suffix, boombeach.com, category-entertainment

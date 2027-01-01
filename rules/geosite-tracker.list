@@ -1,6 +1,6 @@
 # NAME: geosite-tracker
 # SOURCE: MetaCubeX/meta-rules-dat geosite/tracker
-# TOTAL: 243
+# TOTAL: 242
 host-suffix, 004430.xyz, tracker
 host-suffix, 1.tracker.eu.org, tracker
 host-suffix, 1337.abcvg.info, tracker
@@ -9,7 +9,6 @@ host-suffix, 52dic.vip, tracker
 host-suffix, 52pt.site, tracker
 host-suffix, admin.52ywp.com, tracker
 host-suffix, animebytes.tv, tracker
-host-suffix, announce.augrains.com, tracker
 host-suffix, archive.torrentonline.cc, tracker
 host-suffix, audiences.me, tracker
 host-suffix, avistaz.to, tracker
@@ -38,6 +37,7 @@ host-suffix, discover.curiousfacts.blog, tracker
 host-suffix, dmhy.best, tracker
 host-suffix, dmhy.org, tracker
 host-suffix, eastgame.org, tracker
+host-suffix, edgev.duckdns.org, tracker
 host-suffix, et8.org, tracker
 host-suffix, evan.im, tracker
 host-suffix, exodus.desync.com, tracker
@@ -176,7 +176,6 @@ host-suffix, tracker.23794.top, tracker
 host-suffix, tracker.2550505.my, tracker
 host-suffix, tracker.7471.top, tracker
 host-suffix, tracker.aburaya.live, tracker
-host-suffix, tracker.augrains.com, tracker
 host-suffix, tracker.bittor.pw, tracker
 host-suffix, tracker.bluefrog.pw, tracker
 host-suffix, tracker.bunk.im, tracker
@@ -190,12 +189,12 @@ host-suffix, tracker.edkj.club, tracker
 host-suffix, tracker.evergarden.uk, tracker
 host-suffix, tracker.fastpeer.top, tracker
 host-suffix, tracker.filemail.com, tracker
-host-suffix, tracker.fnix.net, tracker
 host-suffix, tracker.foreverpirates.co, tracker
 host-suffix, tracker.gcrenwp.top, tracker
 host-suffix, tracker.gmi.gd, tracker
 host-suffix, tracker.ilibr.org, tracker
 host-suffix, tracker.internetwarriors.net, tracker
+host-suffix, tracker.iperson.xyz, tracker
 host-suffix, tracker.ixuexi.click, tracker
 host-suffix, tracker.jdx3.org, tracker
 host-suffix, tracker.kagami.blog, tracker

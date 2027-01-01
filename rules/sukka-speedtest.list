@@ -2,7 +2,7 @@
 # SOURCE: https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/Clash/domainset/speedtest.txt
 # LICENSE: Sukka's Ruleset, AGPL-3.0
 # Converted by downloads.py
-# TOTAL: 3624
+# TOTAL: 3627
 host, fastme.ir, sukka-speedtest
 host-suffix, nperf.net, sukka-speedtest
 host, s.qnid.cc, sukka-speedtest
@@ -459,6 +459,7 @@ host, ookla-mi01.nexim.it, sukka-speedtest
 host, ookla-mil.seeweb.it, sukka-speedtest
 host, ookla.dl.as4755.net, sukka-speedtest
 host-suffix, ookla.ham1.x-ion.de, sukka-speedtest
+host, ookla.kalafunga.net, sukka-speedtest
 host, ookla.mu.as6453.net, sukka-speedtest
 host, ookla.surnet.com.tr, sukka-speedtest
 host, ookla01.citynet.net, sukka-speedtest
@@ -2741,6 +2742,7 @@ host, speedtestlscr.vexusfiber.com, sukka-speedtest
 host, speedtestmadrid2.vodafone.es, sukka-speedtest
 host, speedtestmia.gethotwired.com, sukka-speedtest
 host, speedtestmm01.interplanet.it, sukka-speedtest
+host, speedtestserver.nntitalia.it, sukka-speedtest
 host, speedtestsirsa.tripleplay.in, sukka-speedtest
 host, speedtestvr01.interplanet.it, sukka-speedtest
 host, spetstfla04.timbrasil.com.br, sukka-speedtest
@@ -3024,6 +3026,7 @@ host, speedtest.bigventuresmedia.com, sukka-speedtest
 host-suffix, speedtest.bluespanwireless.com, sukka-speedtest
 host, speedtest.bri01.launtel.net.au, sukka-speedtest
 host, speedtest.ceanettelecom.com.br, sukka-speedtest
+host, speedtest.clickinformatica.net, sukka-speedtest
 host, speedtest.colera.jctecnics.net, sukka-speedtest
 host, speedtest.csg1.jmfnetworks.net, sukka-speedtest
 host, speedtest.fiberlinknetwork.net, sukka-speedtest

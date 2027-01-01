@@ -1,6 +1,6 @@
 # NAME: geosite-category-dev
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-dev
-# TOTAL: 718
+# TOTAL: 719
 host-suffix, 01.org, category-dev
 host-suffix, accountkit.com, category-dev
 host-suffix, acpica.com, category-dev
@@ -418,6 +418,7 @@ host-suffix, poshtestgallery.com, category-dev
 host-suffix, postgresql.org, category-dev
 host-suffix, postman.com, category-dev
 host-suffix, prd-lender.cdp.internal.unity3d.com, category-dev
+host-suffix, protobuf.dev, category-dev
 host-suffix, pub.dev, category-dev
 host-suffix, putty.org, category-dev
 host-suffix, pwabuilder.com, category-dev
