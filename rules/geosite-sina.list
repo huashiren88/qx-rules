@@ -1,6 +1,6 @@
 # NAME: geosite-sina
 # SOURCE: MetaCubeX/meta-rules-dat geosite/sina
-# TOTAL: 58
+# TOTAL: 59
 host-suffix, 97973.com, sina
 host-suffix, ad.sina.com.cn, sina
 host-suffix, ad.us.sinaimg.cn, sina
@@ -14,6 +14,7 @@ host-suffix, biz.weibo.com, sina
 host-suffix, click.uve.mobile.sina.cn, sina
 host-suffix, click.uve.weibo.com, sina
 host-suffix, hk.weibo.com, sina
+host-suffix, hstong.com, sina
 host-suffix, krcom.cn, sina
 host-suffix, log.mix.sina.com.cn, sina
 host-suffix, log.sina.cn, sina

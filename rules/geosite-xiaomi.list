@@ -1,6 +1,6 @@
 # NAME: geosite-xiaomi
 # SOURCE: MetaCubeX/meta-rules-dat geosite/xiaomi
-# TOTAL: 72
+# TOTAL: 75
 host-suffix, a.market.xiaomi.com, xiaomi
 host-suffix, ad.intl.xiaomi.com, xiaomi
 host-suffix, ad.mi.com, xiaomi
@@ -33,10 +33,12 @@ host-suffix, mijia.tech, xiaomi
 host-suffix, mioffice.cn, xiaomi
 host-suffix, miot-spec.org, xiaomi
 host-suffix, mipay.com, xiaomi
+host-suffix, mipay.net, xiaomi
 host-suffix, misc.in.duokanbox.com, xiaomi
 host-suffix, mitvos.com, xiaomi
 host-suffix, miui.com, xiaomi
 host-suffix, miwifi.com, xiaomi
+host-suffix, mixiaojin.com, xiaomi
 host-suffix, sentry.d.mi.com, xiaomi
 host-suffix, sentry.d.xiaomi.net, xiaomi
 host-suffix, stats.music.xiaomi.com, xiaomi
@@ -49,6 +51,7 @@ host-suffix, xiaoaiassist.com, xiaomi
 host-suffix, xiaomi.cn, xiaomi
 host-suffix, xiaomi.com, xiaomi
 host-suffix, xiaomi.net, xiaomi
+host-suffix, xiaomiauto.com, xiaomi
 host-suffix, xiaomicp.com, xiaomi
 host-suffix, xiaomidns.cn, xiaomi
 host-suffix, xiaomidns.com, xiaomi

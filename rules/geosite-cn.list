@@ -1,6 +1,6 @@
 # NAME: geosite-cn
 # SOURCE: MetaCubeX/meta-rules-dat geosite/cn
-# TOTAL: 108686
+# TOTAL: 108733
 host-suffix, 0.zone, cn
 host-suffix, 00.net, cn
 host-suffix, 000.link, cn
@@ -5847,6 +5847,7 @@ host-suffix, 5ddd.com, cn
 host-suffix, 5dfp.com, cn
 host-suffix, 5dfsd2.com, cn
 host-suffix, 5dgz.com, cn
+host-suffix, 5dinc.com, cn
 host-suffix, 5ding.com, cn
 host-suffix, 5dmail.net, cn
 host-suffix, 5dplay.net, cn
@@ -9111,6 +9112,7 @@ host-suffix, adv.sec.miui.com, cn
 host-suffix, advance.ai, cn
 host-suffix, advanced-microsemi.com, cn
 host-suffix, advanced-pneumatics.com, cn
+host-suffix, advantagex.co, cn
 host-suffix, adver.qq.com, cn
 host-suffix, advertcn.com, cn
 host-suffix, adveteran.com, cn
@@ -9260,6 +9262,7 @@ host-suffix, agel-tech.com, cn
 host-suffix, agelocer.com, cn
 host-suffix, agenge.com, cn
 host-suffix, agenow.com, cn
+host-suffix, agentos-worker.net, cn
 host-suffix, agentscope.io, cn
 host-suffix, agentyun.com, cn
 host-suffix, agentzh.org, cn
@@ -12003,6 +12006,7 @@ host-suffix, attomotion.com, cn
 host-suffix, attop.com, cn
 host-suffix, attri.mobi, cn
 host-suffix, attribuly.com, cn
+host-suffix, attrifytech.com, cn
 host-suffix, atuoyi.com, cn
 host-suffix, atwbz.com, cn
 host-suffix, atyomi.com, cn
@@ -14448,6 +14452,7 @@ host-suffix, bidianbao.com, cn
 host-suffix, bidianer.com, cn
 host-suffix, bidingxing.com, cn
 host-suffix, bidizhaobiao.com, cn
+host-suffix, bidmatrixdsp.com, cn
 host-suffix, bidns.net, cn
 host-suffix, bidtoolads.com, cn
 host-suffix, biduo.cc, cn
@@ -14492,6 +14497,7 @@ host-suffix, bigdatacq.com, cn
 host-suffix, bigdatasafe.org, cn
 host-suffix, bigdatastudy.net, cn
 host-suffix, bigdatawuhan.com, cn
+host-suffix, bigdataxy.com, cn
 host-suffix, bigddg.com, cn
 host-suffix, bige0.com, cn
 host-suffix, bigecko.com, cn
@@ -17595,6 +17601,7 @@ host-suffix, cat-cn.com, cn
 host-suffix, cat898.com, cn
 host-suffix, catalike.com, cn
 host-suffix, catalyst-loading.com, cn
+host-suffix, catarc.tech, cn
 host-suffix, catcat321.com, cn
 host-suffix, catchingdoll.com, cn
 host-suffix, catchyrime.com, cn
@@ -19609,6 +19616,7 @@ host-suffix, chiefmore.com, cn
 host-suffix, chiefpharma.com, cn
 host-suffix, chieftin.org, cn
 host-suffix, chietom.com, cn
+host-suffix, chiffonmai.cloud, cn
 host-suffix, chihao.com, cn
 host-suffix, chihealbio.com, cn
 host-suffix, chiheba.com, cn
@@ -23304,6 +23312,7 @@ host-suffix, comnergy.com, cn
 host-suffix, comocloud.net, cn
 host-suffix, compal.com, cn
 host-suffix, companydns.com, cn
+host-suffix, compass-fit.jp, cn
 host-suffix, compassedu.hk, cn
 host-suffix, compevt.com, cn
 host-suffix, compgoo.com, cn
@@ -29307,6 +29316,7 @@ host-suffix, dwyunparking.com, cn
 host-suffix, dwywood.com, cn
 host-suffix, dwywooden.com, cn
 host-suffix, dwz.lc, cn
+host-suffix, dwz0.cc, cn
 host-suffix, dwzhs.com, cn
 host-suffix, dwzjd.com, cn
 host-suffix, dx-job.com, cn
@@ -30914,6 +30924,7 @@ host-suffix, eoacc2.com, cn
 host-suffix, eoacme-dev.com, cn
 host-suffix, eoaluminium.com, cn
 host-suffix, eobuwieplonline.com, cn
+host-suffix, eodeliver.com, cn
 host-suffix, eoeandroid.com, cn
 host-suffix, eoemarket.com, cn
 host-suffix, eoemarket.net, cn
@@ -31691,6 +31702,7 @@ host-suffix, ezhousetech.com, cn
 host-suffix, ezhu.com, cn
 host-suffix, ezhun.com, cn
 host-suffix, ezhupei.com, cn
+host-suffix, ezijing.com, cn
 host-suffix, eziot.com, cn
 host-suffix, ezjhw.com, cn
 host-suffix, ezlippi.com, cn
@@ -40875,6 +40887,7 @@ host-suffix, hainanlecheng.com, cn
 host-suffix, hainanruiyuan.com, cn
 host-suffix, hainanwangdai.com, cn
 host-suffix, hainanyouxi.com, cn
+host-suffix, hainanyuanyu.com, cn
 host-suffix, hainanyuyue.com, cn
 host-suffix, hainanzuojia.com, cn
 host-suffix, hainawater.com, cn
@@ -42342,6 +42355,7 @@ host-suffix, healthcareol.net, cn
 host-suffix, healthcareyun.com, cn
 host-suffix, healthcn.com, cn
 host-suffix, healthjd.com, cn
+host-suffix, healthlinkiot.com, cn
 host-suffix, healthr.com, cn
 host-suffix, healthybaike.com, cn
 host-suffix, healthych.com, cn
@@ -42895,6 +42909,7 @@ host-suffix, heytapdownload.com, cn
 host-suffix, heytapimage.com, cn
 host-suffix, heytapmobi.com, cn
 host-suffix, heytapugc.com, cn
+host-suffix, heytapvideomode.com, cn
 host-suffix, heytea.com, cn
 host-suffix, heythings-iot.com, cn
 host-suffix, heytime.com, cn
@@ -45807,6 +45822,7 @@ host-suffix, huayulandmarkhotel.com, cn
 host-suffix, huayun.com, cn
 host-suffix, huayunfl.com, cn
 host-suffix, huayuzj.com, cn
+host-suffix, huazan.com, cn
 host-suffix, huazhangautomation.com, cn
 host-suffix, huazhanggroup.com, cn
 host-suffix, huazhen-gs.com, cn
@@ -48216,6 +48232,7 @@ host-suffix, iflying.com, cn
 host-suffix, iflyink.com, cn
 host-suffix, iflyiot.com, cn
 host-suffix, iflynote.com, cn
+host-suffix, iflypix.com, cn
 host-suffix, iflyread.com, cn
 host-suffix, iflyrec.com, cn
 host-suffix, iflyresearch.com, cn
@@ -55139,6 +55156,7 @@ host-suffix, kanshuge.com, cn
 host-suffix, kanshuhai.com, cn
 host-suffix, kanshushi.com, cn
 host-suffix, kansp.com, cn
+host-suffix, kantai8.com, cn
 host-suffix, kantao.net, cn
 host-suffix, kantianqi.net, cn
 host-suffix, kantsuu.com, cn
@@ -55316,6 +55334,7 @@ host-suffix, kdcloud.com, cn
 host-suffix, kdclub.net, cn
 host-suffix, kdcnu.com, cn
 host-suffix, kdf.ink, cn
+host-suffix, kdfpy.com, cn
 host-suffix, kdgalaxy.com, cn
 host-suffix, kdgcsoft.com, cn
 host-suffix, kdhaf.com, cn
@@ -55758,6 +55777,8 @@ host-suffix, kingdee-soft.com, cn
 host-suffix, kingdee.com, cn
 host-suffix, kingdee.com.tw, cn
 host-suffix, kingdee.org, cn
+host-suffix, kingdeect.com, cn
+host-suffix, kingdeepay.com, cn
 host-suffix, kingdeestar.com, cn
 host-suffix, kingdeeyun.com, cn
 host-suffix, kingdelgc.com, cn
@@ -58039,6 +58060,7 @@ host-suffix, leisoon.com, cn
 host-suffix, leisu.com, cn
 host-suffix, leisu123.com, cn
 host-suffix, leisuapi.com, cn
+host-suffix, leisudata.com, cn
 host-suffix, leisurelypanda.com, cn
 host-suffix, leitaibio.com, cn
 host-suffix, leiting.com, cn
@@ -63078,6 +63100,8 @@ host-suffix, micro-bridge.com, cn
 host-suffix, micro-game-client.com, cn
 host-suffix, micro-x.net, cn
 host-suffix, microad-cn.com, cn
+host-suffix, microad.jp, cn
+host-suffix, microad.net, cn
 host-suffix, microaiav.com, cn
 host-suffix, microbeee.com, cn
 host-suffix, microbell.com, cn
@@ -63370,6 +63394,7 @@ host-suffix, mingjinglu.com, cn
 host-suffix, mingjiudu.com, cn
 host-suffix, mingjuyoupin.com, cn
 host-suffix, minglian.com, cn
+host-suffix, mingluji.com, cn
 host-suffix, minglunlaw.com, cn
 host-suffix, minglv.cc, cn
 host-suffix, minglv.com, cn
@@ -63454,6 +63479,7 @@ host-suffix, minip-service.com, cn
 host-suffix, minipacs.com, cn
 host-suffix, miniprogramadmin.com, cn
 host-suffix, minirizhi.com, cn
+host-suffix, miniscloud.com, cn
 host-suffix, minisforum.com, cn
 host-suffix, minishops.co, cn
 host-suffix, miniso.com, cn
@@ -64318,6 +64344,7 @@ host-suffix, moxiu.net, cn
 host-suffix, moxuangenet.com, cn
 host-suffix, moyangmoyang.com, cn
 host-suffix, moyann.com, cn
+host-suffix, moyincloud.com, cn
 host-suffix, moyoyo.com, cn
 host-suffix, moypk.com, cn
 host-suffix, moyubuluo.com, cn
@@ -65491,6 +65518,7 @@ host-suffix, nasgetinfo.com, cn
 host-suffix, nasimobi.com, cn
 host-suffix, nasinet.com, cn
 host-suffix, naslab.club, cn
+host-suffix, nassch.com, cn
 host-suffix, nastcorp.com, cn
 host-suffix, nasuiyile.com, cn
 host-suffix, nasyeo.com, cn
@@ -66310,6 +66338,7 @@ host-suffix, nightcity.pub, cn
 host-suffix, nightmare.press, cn
 host-suffix, nihao.net, cn
 host-suffix, nihaoafrica.org, cn
+host-suffix, nihaocdn.com, cn
 host-suffix, nihaodd.com, cn
 host-suffix, nihaotv.net, cn
 host-suffix, nihaotw.com, cn
@@ -69122,6 +69151,7 @@ host-suffix, packetmania.net, cn
 host-suffix, packsky.com, cn
 host-suffix, packtom.com, cn
 host-suffix, packty.com, cn
+host-suffix, packyapi.com, cn
 host-suffix, pacmantwo.com, cn
 host-suffix, pacs-plus.com, cn
 host-suffix, pactera.com, cn
@@ -72358,6 +72388,7 @@ host-suffix, qingyun-it.com, cn
 host-suffix, qingyun.com, cn
 host-suffix, qingyuntrip.com, cn
 host-suffix, qingyunzu.com, cn
+host-suffix, qingyxr.com, cn
 host-suffix, qingzhanshi.com, cn
 host-suffix, qingzhicheng.com, cn
 host-suffix, qingzhiwenku.com, cn
@@ -74888,6 +74919,7 @@ host-suffix, roadqu.com, cn
 host-suffix, roadsignads.com, cn
 host-suffix, roadtoempress.com, cn
 host-suffix, roadwaygroup.com, cn
+host-suffix, roai.cloud, cn
 host-suffix, roai.shop, cn
 host-suffix, roaing.com, cn
 host-suffix, robam.com, cn
@@ -75223,6 +75255,7 @@ host-suffix, rtfzfl.com, cn
 host-suffix, rthpc.com, cn
 host-suffix, rtmap.com, cn
 host-suffix, rtmobi.cc, cn
+host-suffix, rtnsvc.com, cn
 host-suffix, rtprc.org, cn
 host-suffix, rtrrx.com, cn
 host-suffix, rtsaas.com, cn
@@ -77892,6 +77925,7 @@ host-suffix, shangluo.co, cn
 host-suffix, shanglushan.com, cn
 host-suffix, shanglv51.com, cn
 host-suffix, shangnaxue.net, cn
+host-suffix, shangou.com, cn
 host-suffix, shangpin.com, cn
 host-suffix, shangpinshou.com, cn
 host-suffix, shangpo.com, cn
@@ -81604,6 +81638,7 @@ host-suffix, spsb114.com, cn
 host-suffix, spsicloudport.com, cn
 host-suffix, spsisctgroup.com, cn
 host-suffix, spsisncl.com, cn
+host-suffix, spsspro.com, cn
 host-suffix, spst1.com, cn
 host-suffix, spst2.com, cn
 host-suffix, spsy.org, cn
@@ -85091,6 +85126,7 @@ host-suffix, tebie6.com, cn
 host-suffix, tebiefuza.cloud, cn
 host-suffix, tebiezhuan.com, cn
 host-suffix, teboncapital.com, cn
+host-suffix, tec-do.com, cn
 host-suffix, tec73.com, cn
 host-suffix, tecbbs.com, cn
 host-suffix, tecenet.com, cn
@@ -85976,6 +86012,7 @@ host-suffix, tianhejiayi.com, cn
 host-suffix, tianheoil.com, cn
 host-suffix, tianhepiano.com, cn
 host-suffix, tianheplaza.com, cn
+host-suffix, tianheshiye.com, cn
 host-suffix, tianhetech.com, cn
 host-suffix, tianhongchina.com, cn
 host-suffix, tianhonglaser.com, cn
@@ -93339,6 +93376,7 @@ host-suffix, wkddkyy.com, cn
 host-suffix, wkdimg.com, cn
 host-suffix, wkdty.com, cn
 host-suffix, wkepu.com, cn
+host-suffix, wkfm.net, cn
 host-suffix, wkhub.com, cn
 host-suffix, wkimg.com, cn
 host-suffix, wklken.me, cn
@@ -95407,6 +95445,7 @@ host-suffix, xfadx.com, cn
 host-suffix, xfannix.com, cn
 host-suffix, xfaqwlw.com, cn
 host-suffix, xfb315.com, cn
+host-suffix, xfb365.com, cn
 host-suffix, xfbst.com, cn
 host-suffix, xfcjn.com, cn
 host-suffix, xfcn.com, cn
@@ -95824,6 +95863,7 @@ host-suffix, xianxwzj.com, cn
 host-suffix, xianyang888.com, cn
 host-suffix, xianyongyong.com, cn
 host-suffix, xianyouhe.com, cn
+host-suffix, xianyu.com, cn
 host-suffix, xianyuange.com, cn
 host-suffix, xianyudanji.net, cn
 host-suffix, xianyugame.com, cn
@@ -96144,6 +96184,7 @@ host-suffix, xiaopaitech.com, cn
 host-suffix, xiaopaotec.com, cn
 host-suffix, xiaopeiqing.com, cn
 host-suffix, xiaopeng.com, cn
+host-suffix, xiaopeng.link, cn
 host-suffix, xiaophy.com, cn
 host-suffix, xiaopi.com, cn
 host-suffix, xiaopinchuxing.com, cn
@@ -98467,6 +98508,7 @@ host-suffix, xundns.net, cn
 host-suffix, xundupdf.com, cn
 host-suffix, xunfan.net, cn
 host-suffix, xunfang.com, cn
+host-suffix, xunfeihealthcare.com, cn
 host-suffix, xunfeivr.com, cn
 host-suffix, xunfeixxj.com, cn
 host-suffix, xungejiang.com, cn
@@ -101732,6 +101774,7 @@ host-suffix, yonho.com, cn
 host-suffix, yonjan.com, cn
 host-suffix, yonkersz.com, cn
 host-suffix, yonlive.com, cn
+host-suffix, yonsuite.com, cn
 host-suffix, yonthin.com, cn
 host-suffix, yonyou.com, cn
 host-suffix, yonyouaud.com, cn
@@ -103007,6 +103050,7 @@ host-suffix, yundaltl.com, cn
 host-suffix, yundangnet.com, cn
 host-suffix, yundaomen.com, cn
 host-suffix, yundasys.com, cn
+host-suffix, yundeeiot.com, cn
 host-suffix, yundianseo.com, cn
 host-suffix, yundiantech.com, cn
 host-suffix, yundingdun.com, cn
@@ -103143,6 +103187,7 @@ host-suffix, yunmengdata.com, cn
 host-suffix, yunmianqian.com, cn
 host-suffix, yunmoseo.com, cn
 host-suffix, yunmoxing.com, cn
+host-suffix, yunmu.plus, cn
 host-suffix, yunn-tech.com, cn
 host-suffix, yunna.me, cn
 host-suffix, yunnan.vip, cn
@@ -103616,6 +103661,7 @@ host-suffix, yxt.com, cn
 host-suffix, yxtidc.com, cn
 host-suffix, yxtk.xyz, cn
 host-suffix, yxttzb.com, cn
+host-suffix, yxtv.online, cn
 host-suffix, yxtvg.com, cn
 host-suffix, yxuankeji.com, cn
 host-suffix, yxun.net, cn
@@ -107381,6 +107427,7 @@ host-suffix, zmnedu.com, cn
 host-suffix, zmnh.com, cn
 host-suffix, zmnjtwx.com, cn
 host-suffix, zmnoa.com, cn
+host-suffix, zmoyun.com, cn
 host-suffix, zmpal.com, cn
 host-suffix, zmqdez.ru, cn
 host-suffix, zmqh.com, cn

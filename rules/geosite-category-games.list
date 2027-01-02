@@ -1,6 +1,6 @@
 # NAME: geosite-category-games
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-games
-# TOTAL: 1218
+# TOTAL: 1220
 host-suffix, 100classicbooks.com, category-games
 host-suffix, 123u.com, category-games
 host-suffix, 17173.com, category-games
@@ -386,6 +386,7 @@ host-suffix, humblebundle.com, category-games
 host-suffix, hutpromos.com, category-games
 host-suffix, hycdn.cn, category-games
 host-suffix, hycdn.com, category-games
+host-suffix, hyhudong.com, category-games
 host-suffix, hypergryph.cn, category-games
 host-suffix, hypergryph.com, category-games
 host-suffix, hypergryph.com.cn, category-games
@@ -492,6 +493,7 @@ host-suffix, mail4399.com, category-games
 host-suffix, maimai.wahlap.com, category-games
 host-suffix, maindown4399.com, category-games
 host-suffix, makearmanotwar.com, category-games
+host-suffix, manjuu.com, category-games
 host-suffix, marioandluigidreamteam.com, category-games
 host-suffix, mariobroswii.com, category-games
 host-suffix, mariokart.cn, category-games

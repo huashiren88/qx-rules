@@ -1,6 +1,6 @@
 # NAME: geosite-tencent
 # SOURCE: MetaCubeX/meta-rules-dat geosite/tencent
-# TOTAL: 691
+# TOTAL: 697
 host-suffix, 17roco.com, tencent
 host-suffix, 97ting.com, tencent
 host-suffix, acctdns.com, tencent
@@ -381,6 +381,7 @@ host-suffix, qeodns.net, tencent
 host-suffix, qidian.com, tencent
 host-suffix, qlivecdn.com, tencent
 host-suffix, qlogo.cn, tencent
+host-suffix, qmail.com, tencent
 host-suffix, qpic.cn, tencent
 host-suffix, qq.cn.com, tencent
 host-suffix, qq.com, tencent
@@ -407,6 +408,7 @@ host-suffix, roblox.cn, tencent
 host-suffix, robloxdev.cn, tencent
 host-suffix, rongshuxia.com, tencent
 host-suffix, rtx.com.cn, tencent
+host-suffix, rtxapp.com, tencent
 host-suffix, rumt-sg.com, tencent
 host-suffix, rumt-us.com, tencent
 host-suffix, rumt-zh.com, tencent
@@ -574,11 +576,14 @@ host-suffix, tencentgames.com, tencent
 host-suffix, tencentid.com, tencent
 host-suffix, tencentidentity.com, tencent
 host-suffix, tencentmaas.com, tencent
+host-suffix, tencentmeeting.cn, tencent
+host-suffix, tencentmeeting.com, tencent
 host-suffix, tencentmiying.com, tencent
 host-suffix, tencentmusic.com, tencent
 host-suffix, tencentproxy.com, tencent
 host-suffix, tencentrio.com, tencent
 host-suffix, tencentstart.com, tencent
+host-suffix, tencentsuite.com, tencent
 host-suffix, tencenttid.com, tencent
 host-suffix, tencentwemeet.club, tencent
 host-suffix, tencentwepark.com, tencent
@@ -663,6 +668,7 @@ host-suffix, wxcloudrun.com, tencent
 host-suffix, wxgateway.com, tencent
 host-suffix, wxlivecdn.com, tencent
 host-suffix, wxmpurl.cn, tencent
+host-suffix, wxworklive.com, tencent
 host-suffix, xiangrikuijianzhan.com, tencent
 host-suffix, xiangrikuisite.com, tencent
 host-suffix, ximalaya.com, tencent
