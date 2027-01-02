@@ -1,6 +1,6 @@
 # NAME: geosite-category-games
 # SOURCE: MetaCubeX/meta-rules-dat geosite/category-games
-# TOTAL: 1218
+# TOTAL: 1220
 DOMAIN-SUFFIX,100classicbooks.com
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,17173.com
@@ -386,6 +386,7 @@ DOMAIN-SUFFIX,humblebundle.com
 DOMAIN-SUFFIX,hutpromos.com
 DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,hycdn.com
+DOMAIN-SUFFIX,hyhudong.com
 DOMAIN-SUFFIX,hypergryph.cn
 DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,hypergryph.com.cn
@@ -492,6 +493,7 @@ DOMAIN-SUFFIX,mail4399.com
 DOMAIN-SUFFIX,maimai.wahlap.com
 DOMAIN-SUFFIX,maindown4399.com
 DOMAIN-SUFFIX,makearmanotwar.com
+DOMAIN-SUFFIX,manjuu.com
 DOMAIN-SUFFIX,marioandluigidreamteam.com
 DOMAIN-SUFFIX,mariobroswii.com
 DOMAIN-SUFFIX,mariokart.cn
